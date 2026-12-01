@@ -1104,6 +1104,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "b11e2a733bb942e7bc7e81c93c7c2ef2",
+          "submitted_at": "2026-12-01T16:04:49.714115+00:00",
+          "options": {
+            "a2": "鸯走",
+            "a3": "啡走",
+            "a1": "茶走",
+            "a4": "华田走"
+          },
+          "label": "a1",
+          "answer": "茶走",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1236,
+            921
+          ],
+          "after": [
+            1237,
+            922
+          ]
         }
       ]
     },
@@ -1919,6 +1942,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "53288b30839645198007d90370bf5cbc",
+          "submitted_at": "2026-12-01T16:04:48.422659+00:00",
+          "options": {
+            "a1": "烟味",
+            "a2": "尼古丁",
+            "a4": "心烧",
+            "a3": "敬烟"
+          },
+          "label": "a2",
+          "answer": "尼古丁",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1235,
+            920
+          ],
+          "after": [
+            1236,
+            921
+          ]
         }
       ]
     },
@@ -10383,6 +10429,118 @@
           "after": [
             1233,
             918
+          ]
+        }
+      ]
+    },
+    "5f382dc67a2ed0432d21183e7ddd371b63fdc49adca3a3ac57b699665d0135d3": {
+      "question": "以下哪首不是陈奕迅的歌？",
+      "attempts": [
+        {
+          "id": "a5d600505536488088c18f0e4ac5027e",
+          "submitted_at": "2026-12-01T16:02:08.657314+00:00",
+          "options": {
+            "a1": "我不好爱",
+            "a4": "我有我爱你",
+            "a3": "我们爱过就好",
+            "a2": "我怕你不肯"
+          },
+          "label": "a4",
+          "answer": "我有我爱你",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            2548,
+            1427
+          ],
+          "after": [
+            2549,
+            1427
+          ]
+        }
+      ]
+    },
+    "65548b2abaf56920715715a940dbb6feaa740d88f805d24f4fbbff16f6800d22": {
+      "question": "以下哪首歌不是陈奕迅翻唱的？",
+      "attempts": [
+        {
+          "id": "fa660cd24e274f93b6f072198befd00e",
+          "submitted_at": "2026-12-01T16:02:37.647499+00:00",
+          "options": {
+            "a1": "活跃症",
+            "a3": "倾城",
+            "a2": "囍帖街",
+            "a4": "尼古丁"
+          },
+          "label": "a4",
+          "answer": "尼古丁",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            2549,
+            1427
+          ],
+          "after": [
+            2550,
+            1427
+          ]
+        }
+      ]
+    },
+    "d85d72a100156b5b6d8966dad14ec68be9ef8571477abb861b01379453efe9b5": {
+      "question": "【《L.O.V.E.》录音】鼓手因为什么原因当时无法第一时间赶去广州录音？",
+      "attempts": [
+        {
+          "id": "91ff6ad1b02f41eba37fb00b95a58b16",
+          "submitted_at": "2026-12-01T16:02:54.281834+00:00",
+          "options": {
+            "a2": "找不到护照",
+            "a3": "坐错车",
+            "a1": "睡过头",
+            "a4": "不能说的秘密"
+          },
+          "label": "a2",
+          "answer": "找不到护照",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2550,
+            1427
+          ],
+          "after": [
+            2551,
+            1428
+          ]
+        }
+      ]
+    },
+    "e051e0462850f4c79be89414d17392b8ba512374fb0312d61154586c4c211aaa": {
+      "question": "以下哪张专辑不是2002年发行的？",
+      "attempts": [
+        {
+          "id": "ef356504a29b4c0f84c9d3052fd319ef",
+          "submitted_at": "2026-12-01T16:04:46.636396+00:00",
+          "options": {
+            "a4": "The Line Up",
+            "a2": "Special Thanks to",
+            "a1": "黑白灰",
+            "a3": "五星级的家"
+          },
+          "label": "a1",
+          "answer": "黑白灰",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1234,
+            919
+          ],
+          "after": [
+            1235,
+            920
           ]
         }
       ]
