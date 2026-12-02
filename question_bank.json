@@ -4361,6 +4361,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "d54047ed452348e8bab9c4242dd65ce9",
+          "submitted_at": "2026-12-02T16:01:48.269617+00:00",
+          "options": {
+            "a3": "超人的主题曲",
+            "a1": "不死传说",
+            "a4": "龙珠二世",
+            "a2": "我的理想"
+          },
+          "label": "a4",
+          "answer": "龙珠二世",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2551,
+            1428
+          ],
+          "after": [
+            2552,
+            1429
+          ]
         }
       ]
     },
@@ -10541,6 +10564,146 @@
           "after": [
             1235,
             920
+          ]
+        }
+      ]
+    },
+    "872fe53d060e9f0346f1bc5a2cf6b66a340a8d32cb0fb7bb6d2129f9d350ae7b": {
+      "question": "陈奕迅&杨千嬅《其实我记得》华星原本是想给哪两个歌手合唱的？",
+      "attempts": [
+        {
+          "id": "5643d14582d747738ad585d705a29151",
+          "submitted_at": "2026-12-02T16:01:58.899909+00:00",
+          "options": {
+            "a1": "郑秀文&许志安",
+            "a3": "梁汉文&李美林",
+            "a2": "海俊杰&何超仪",
+            "a4": "许建邦&滕丽明"
+          },
+          "label": "a1",
+          "answer": "郑秀文&许志安",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            2552,
+            1429
+          ],
+          "after": [
+            2553,
+            1429
+          ]
+        }
+      ]
+    },
+    "2272fffa7814e59937a4a3dc56f1604ab09900b26760d0110f2d3624f14d50de": {
+      "question": "由陈奕迅演唱的《将爱情进行到底》的主题曲是？",
+      "attempts": [
+        {
+          "id": "ae40dd94bfe645a8a340f22c15ed588e",
+          "submitted_at": "2026-12-02T16:02:06.419083+00:00",
+          "options": {
+            "a2": "因为爱情",
+            "a1": "稳稳的幸福",
+            "a3": "人人爱",
+            "a4": "等你爱我"
+          },
+          "label": "a2",
+          "answer": "因为爱情",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2553,
+            1429
+          ],
+          "after": [
+            2554,
+            1430
+          ]
+        }
+      ]
+    },
+    "65de87f557888fa5278df1987c8639ce94a2a8076d70ad08b27e52e0778eb621": {
+      "question": "以下哪首不是陈奕迅 FEAR AND DREAMS 香港演唱会的Encore曲目？",
+      "attempts": [
+        {
+          "id": "16e598c08a0a42c2998c7da230f149dc",
+          "submitted_at": "2026-12-02T16:04:09.604126+00:00",
+          "options": {
+            "a4": "我们万岁",
+            "a3": "是但求其爱",
+            "a2": "孤勇者",
+            "a1": "渐渐"
+          },
+          "label": "a4",
+          "answer": "我们万岁",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1237,
+            922
+          ],
+          "after": [
+            1238,
+            923
+          ]
+        }
+      ]
+    },
+    "8971b42b88a15abb14b6c37f4e29361af8934bdad1a154680230a907b1a89196": {
+      "question": "陈奕迅哪一张专辑的歌词全部由潘源良填写？",
+      "attempts": [
+        {
+          "id": "12ce7965adcf4780bcae403d4794f346",
+          "submitted_at": "2026-12-02T16:04:25.770172+00:00",
+          "options": {
+            "a3": "准备中",
+            "a1": "H3M",
+            "a2": "天佑爱人",
+            "a4": "What's going on"
+          },
+          "label": "a3",
+          "answer": "准备中",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1238,
+            923
+          ],
+          "after": [
+            1239,
+            924
+          ]
+        }
+      ]
+    },
+    "899b826fc5844bed00793e8173f9e371dddb6ee8ad6f2c03cb6bc3b593cac4e5": {
+      "question": "陈奕迅在歌曲《北京欢迎你》中唱的是哪一句？",
+      "attempts": [
+        {
+          "id": "224b1826163f44469f62174ef8fc92f4",
+          "submitted_at": "2026-12-02T16:04:31.929317+00:00",
+          "options": {
+            "a3": "让我们都加油去超越自己",
+            "a4": "画意诗情带笑意，只为等待你",
+            "a1": "有勇气就会有奇迹",
+            "a2": "北京欢迎你，有梦想谁都了不起"
+          },
+          "label": "a1",
+          "answer": "有勇气就会有奇迹",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1239,
+            924
+          ],
+          "after": [
+            1240,
+            925
           ]
         }
       ]
