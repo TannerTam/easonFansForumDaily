@@ -4317,6 +4317,29 @@
             2453,
             1357
           ]
+        },
+        {
+          "id": "09d76d14461a4524adbb27c076c2c544",
+          "submitted_at": "2026-12-03T16:03:10.174567+00:00",
+          "options": {
+            "a3": "等你爱我",
+            "a1": "今天等我来",
+            "a2": "不能再等待",
+            "a4": "等我先说"
+          },
+          "label": "a4",
+          "answer": "等我先说",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1242,
+            927
+          ],
+          "after": [
+            1243,
+            928
+          ]
         }
       ]
     },
@@ -6496,6 +6519,52 @@
             1161,
             859
           ]
+        },
+        {
+          "id": "0aa4b4afd0ab42248f89b5ed76c2953f",
+          "submitted_at": "2026-12-03T16:01:44.828791+00:00",
+          "options": {
+            "a3": "刘德华",
+            "a1": "胡枫",
+            "a2": "张学友",
+            "a4": "草蜢"
+          },
+          "label": "a4",
+          "answer": "草蜢",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2554,
+            1430
+          ],
+          "after": [
+            2555,
+            1431
+          ]
+        },
+        {
+          "id": "65b5f5f713fd42e4b805797d14336225",
+          "submitted_at": "2026-12-03T16:03:04.850457+00:00",
+          "options": {
+            "a2": "张学友",
+            "a3": "刘德华",
+            "a1": "胡枫",
+            "a4": "草蜢"
+          },
+          "label": "a4",
+          "answer": "草蜢",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1240,
+            925
+          ],
+          "after": [
+            1241,
+            926
+          ]
         }
       ]
     },
@@ -6854,6 +6923,29 @@
           "after": [
             2454,
             1358
+          ]
+        },
+        {
+          "id": "477df976eccf4797a529c4bfc44f923b",
+          "submitted_at": "2026-12-03T16:03:08.342407+00:00",
+          "options": {
+            "a2": "葡萄成熟时",
+            "a3": "今天只做一件事",
+            "a4": "时代巨轮",
+            "a1": "岁月如歌"
+          },
+          "label": "a2",
+          "answer": "葡萄成熟时",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1241,
+            926
+          ],
+          "after": [
+            1242,
+            927
           ]
         }
       ]
@@ -8247,6 +8339,29 @@
           "after": [
             1172,
             867
+          ]
+        },
+        {
+          "id": "37979cd149bf45abaf2b1d1ab9e103aa",
+          "submitted_at": "2026-12-03T16:01:46.451264+00:00",
+          "options": {
+            "a4": "一个人",
+            "a3": "他一个人",
+            "a2": "喜欢一个人",
+            "a1": "一个人失眠"
+          },
+          "label": "a1",
+          "answer": "一个人失眠",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2555,
+            1431
+          ],
+          "after": [
+            2556,
+            1432
           ]
         }
       ]
@@ -10704,6 +10819,34 @@
           "after": [
             1240,
             925
+          ]
+        }
+      ]
+    },
+    "56bdabf8967acfcefe68ad1789bde47da4a0052c8ed4a7984898ab07ffa757d4": {
+      "question": "以下哪首歌是陈奕迅作曲的？",
+      "attempts": [
+        {
+          "id": "b7298f23c5f34e098934cebb0d29b892",
+          "submitted_at": "2026-12-03T16:01:54.732413+00:00",
+          "options": {
+            "a4": "新的世界",
+            "a3": "新广告歌",
+            "a1": "新美人主义",
+            "a2": "新曲+精选"
+          },
+          "label": "a2",
+          "answer": "新曲+精选",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2556,
+            1432
+          ],
+          "after": [
+            2557,
+            1433
           ]
         }
       ]
