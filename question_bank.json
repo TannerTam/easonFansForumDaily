@@ -2803,6 +2803,29 @@
             2480,
             1376
           ]
+        },
+        {
+          "id": "edf3128d9ca84295a8f64952981e4646",
+          "submitted_at": "2026-12-04T16:01:37.911310+00:00",
+          "options": {
+            "a2": "与我常在",
+            "a4": "我的快乐时代",
+            "a3": "酝酿",
+            "a1": "一滴眼泪"
+          },
+          "label": "a4",
+          "answer": "我的快乐时代",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2557,
+            1433
+          ],
+          "after": [
+            2558,
+            1434
+          ]
         }
       ]
     },
@@ -8172,6 +8195,29 @@
             1167,
             863
           ]
+        },
+        {
+          "id": "1bc30e46f45a4801a12e583173cf495c",
+          "submitted_at": "2026-12-04T16:02:06.082786+00:00",
+          "options": {
+            "a2": "快乐女孩",
+            "a4": "快乐男生",
+            "a3": "愚人快乐",
+            "a1": "阴天快乐"
+          },
+          "label": "a2",
+          "answer": "快乐女孩",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2558,
+            1434
+          ],
+          "after": [
+            2559,
+            1435
+          ]
         }
       ]
     },
@@ -10847,6 +10893,118 @@
           "after": [
             2557,
             1433
+          ]
+        }
+      ]
+    },
+    "4530b03670f8fe2173c783ce96a729183fff2f96e8a2e398b0b77e6e7818614a": {
+      "question": "所长是什么生肖的？",
+      "attempts": [
+        {
+          "id": "a747bc55a37a4cc5aa5f2d486e1eb87b",
+          "submitted_at": "2026-12-04T16:02:14.624216+00:00",
+          "options": {
+            "a3": "牛",
+            "a4": "蛇",
+            "a2": "龙",
+            "a1": "虎"
+          },
+          "label": "a2",
+          "answer": "龙",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            2559,
+            1435
+          ],
+          "after": [
+            2560,
+            1435
+          ]
+        }
+      ]
+    },
+    "28aadb3126e821e510244d147ae10f0c5d232b33038441c770ca91c82ce5961a": {
+      "question": "以下哪首不是陈奕迅的歌？",
+      "attempts": [
+        {
+          "id": "c65d49293d4e44b5aaf363752ec4db3e",
+          "submitted_at": "2026-12-04T16:04:01.590940+00:00",
+          "options": {
+            "a3": "我也不会那么做",
+            "a2": "今天只做一件事",
+            "a1": "这样的一个麻烦",
+            "a4": "到底要我怎么做"
+          },
+          "label": "a1",
+          "answer": "这样的一个麻烦",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            1243,
+            928
+          ],
+          "after": [
+            1244,
+            928
+          ]
+        }
+      ]
+    },
+    "ef04bf751ee8fc68549e8fcd019a7665c5969acddc13f44c756a0bb60a58b184": {
+      "question": "在《陈鲁豫·慢谈》中，陈奕迅说每首歌都有它的命，提到什么歌一开始不红，近十年大家才发现它的好？",
+      "attempts": [
+        {
+          "id": "efe6107023a84b2485d973a5283867fd",
+          "submitted_at": "2026-12-04T16:04:25.748652+00:00",
+          "options": {
+            "a2": "时代曲",
+            "a1": "一滴眼泪",
+            "a3": "天下无双",
+            "a4": "黄金时代"
+          },
+          "label": "a1",
+          "answer": "一滴眼泪",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            1244,
+            928
+          ],
+          "after": [
+            1245,
+            928
+          ]
+        }
+      ]
+    },
+    "69c1fd022180fe1256c741dd7ca19ae020a83c2b4c94510ef0f7e6ff984f5dfe": {
+      "question": "陈奕迅 FEAR AND DREAMS 巡回演唱会总共开了多少场？",
+      "attempts": [
+        {
+          "id": "7ed7d5c945e847a1997cce71609da6b9",
+          "submitted_at": "2026-12-04T16:04:32.540203+00:00",
+          "options": {
+            "a3": "128",
+            "a4": "218",
+            "a1": "174",
+            "a2": "182"
+          },
+          "label": "a2",
+          "answer": "182",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1245,
+            928
+          ],
+          "after": [
+            1246,
+            929
           ]
         }
       ]
