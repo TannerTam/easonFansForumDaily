@@ -37,6 +37,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "ea1f5bffcea54f929281466a279a2503",
+          "submitted_at": "2026-12-05T16:02:11.537784+00:00",
+          "options": {
+            "a4": "我们万岁",
+            "a1": "我感激",
+            "a2": "我要的",
+            "a3": "我甲你"
+          },
+          "label": "a2",
+          "answer": "我要的",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2562,
+            1437
+          ],
+          "after": [
+            2563,
+            1438
+          ]
         }
       ]
     },
@@ -4094,6 +4117,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "823c4bfe790e450799c48ea03e2ea2a4",
+          "submitted_at": "2026-12-05T16:02:05.962239+00:00",
+          "options": {
+            "a4": "冤家",
+            "a2": "兄弟",
+            "a3": "乜嘢啫",
+            "a1": "最佳损友"
+          },
+          "label": "a1",
+          "answer": "最佳损友",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2561,
+            1436
+          ],
+          "after": [
+            2562,
+            1437
+          ]
         }
       ]
     },
@@ -6108,6 +6154,29 @@
           "after": [
             2455,
             1359
+          ]
+        },
+        {
+          "id": "5ac954a0c7ae46cbaba4a0afd6115e0f",
+          "submitted_at": "2026-12-05T16:04:04.557020+00:00",
+          "options": {
+            "a2": "《The Line Up》",
+            "a4": "《The Easy Ride 》",
+            "a3": "《反正是我》",
+            "a1": "《打得火热》"
+          },
+          "label": "a4",
+          "answer": "《The Easy Ride 》",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1247,
+            930
+          ],
+          "after": [
+            1248,
+            931
           ]
         }
       ]
@@ -10060,6 +10129,29 @@
             2533,
             1415
           ]
+        },
+        {
+          "id": "69fc3a392ce94dc5bf0e44c6b5c62153",
+          "submitted_at": "2026-12-05T16:04:01.784446+00:00",
+          "options": {
+            "a4": "好人",
+            "a1": "大人",
+            "a3": "坏情人",
+            "a2": "敌人"
+          },
+          "label": "a4",
+          "answer": "好人",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1246,
+            929
+          ],
+          "after": [
+            1247,
+            930
+          ]
         }
       ]
     },
@@ -11005,6 +11097,62 @@
           "after": [
             1246,
             929
+          ]
+        }
+      ]
+    },
+    "2ce08e8d2da30335f25c4e37b30d88a6da67b40d6bc6addb63cc71fc4591fd83": {
+      "question": "2026年7月5日Eason《It's About Time》生日会为现场主持人单独唱了什么歌曲？",
+      "attempts": [
+        {
+          "id": "24635fa62ec44e74985518d6f04b952d",
+          "submitted_at": "2026-12-05T16:01:59.893589+00:00",
+          "options": {
+            "a2": "反高潮",
+            "a3": "不知所谓",
+            "a4": "与我常在",
+            "a1": "昨日"
+          },
+          "label": "a3",
+          "answer": "不知所谓",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2560,
+            1435
+          ],
+          "after": [
+            2561,
+            1436
+          ]
+        }
+      ]
+    },
+    "c7c6cc62b084bb38303ca045cfc660b60988a05ca2f0b1a4fcd796717b8686f6": {
+      "question": "以下哪首歌不是陈奕迅翻唱的？",
+      "attempts": [
+        {
+          "id": "45b884c0eb1543f5a52cf8913dd52911",
+          "submitted_at": "2026-12-05T16:04:49.091740+00:00",
+          "options": {
+            "a1": "望月",
+            "a4": "异梦",
+            "a3": "禁色",
+            "a2": "破晓"
+          },
+          "label": "a3",
+          "answer": "禁色",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            1248,
+            931
+          ],
+          "after": [
+            1249,
+            931
           ]
         }
       ]
