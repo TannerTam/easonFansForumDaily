@@ -1195,6 +1195,29 @@
             2541,
             1420
           ]
+        },
+        {
+          "id": "150333fb66f0432586c701fd39c1cc3d",
+          "submitted_at": "2026-12-06T16:04:58.194019+00:00",
+          "options": {
+            "a3": "想哭",
+            "a2": "可以了",
+            "a1": "我怎么可以哭",
+            "a4": "你为什么哭了呢"
+          },
+          "label": "a3",
+          "answer": "想哭",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1250,
+            932
+          ],
+          "after": [
+            1251,
+            933
+          ]
         }
       ]
     },
@@ -7719,6 +7742,29 @@
             2469,
             1368
           ]
+        },
+        {
+          "id": "a09b7586ad28462d948a65cd8aeaf6bb",
+          "submitted_at": "2026-12-06T16:01:55.826335+00:00",
+          "options": {
+            "a2": "Aren’t you glad",
+            "a3": "Stranger under my skin",
+            "a1": "Just between the two of us",
+            "a4": "Mr.lonely"
+          },
+          "label": "a2",
+          "answer": "Aren’t you glad",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2563,
+            1438
+          ],
+          "after": [
+            2564,
+            1439
+          ]
         }
       ]
     },
@@ -8878,6 +8924,29 @@
             2496,
             1385
           ]
+        },
+        {
+          "id": "7d562f9b4de54ca28ce2571f0223e090",
+          "submitted_at": "2026-12-06T16:01:58.180801+00:00",
+          "options": {
+            "a1": "梁汉文 - 淡季",
+            "a2": "张韶涵 - 第五季",
+            "a3": "张含韵 - 最想念的季节",
+            "a4": "李克勤 - 换季"
+          },
+          "label": "a4",
+          "answer": "李克勤 - 换季",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2564,
+            1439
+          ],
+          "after": [
+            2565,
+            1440
+          ]
         }
       ]
     },
@@ -9961,6 +10030,29 @@
             2524,
             1408
           ]
+        },
+        {
+          "id": "a71b97b45ea548d6b333fdae01883e91",
+          "submitted_at": "2026-12-06T16:04:54.508140+00:00",
+          "options": {
+            "a1": "广州",
+            "a2": "深圳",
+            "a3": "香港",
+            "a4": "上海"
+          },
+          "label": "a3",
+          "answer": "香港",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1249,
+            931
+          ],
+          "after": [
+            1250,
+            932
+          ]
         }
       ]
     },
@@ -10539,6 +10631,29 @@
             2544,
             1423
           ]
+        },
+        {
+          "id": "7d0a1371cf6b486cab35a75b070f92ef",
+          "submitted_at": "2026-12-06T16:02:05.265986+00:00",
+          "options": {
+            "a3": "我们都寂寞",
+            "a2": "像一句广告",
+            "a1": "十年",
+            "a4": "天下无双"
+          },
+          "label": "a4",
+          "answer": "天下无双",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2565,
+            1440
+          ],
+          "after": [
+            2566,
+            1441
+          ]
         }
       ]
     },
@@ -10957,6 +11072,29 @@
           "after": [
             1240,
             925
+          ]
+        },
+        {
+          "id": "6c32737b944f41878209bce5962a798a",
+          "submitted_at": "2026-12-06T16:05:00.507664+00:00",
+          "options": {
+            "a1": "有勇气就会有奇迹",
+            "a2": "北京欢迎你，有梦想谁都了不起",
+            "a3": "让我们都加油去超越自己",
+            "a4": "画意诗情带笑意，只为等待你"
+          },
+          "label": "a1",
+          "answer": "有勇气就会有奇迹",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1251,
+            933
+          ],
+          "after": [
+            1252,
+            934
           ]
         }
       ]
