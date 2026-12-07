@@ -9250,6 +9250,29 @@
             2503,
             1391
           ]
+        },
+        {
+          "id": "9d8bd8381dd442d78affba794ff35962",
+          "submitted_at": "2026-12-07T16:01:41.073823+00:00",
+          "options": {
+            "a4": "1874",
+            "a1": "明年今日",
+            "a2": "大开眼界",
+            "a3": "人来人往"
+          },
+          "label": "a2",
+          "answer": "大开眼界",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2566,
+            1441
+          ],
+          "after": [
+            2567,
+            1442
+          ]
         }
       ]
     },
@@ -10272,6 +10295,29 @@
             1218,
             905
           ]
+        },
+        {
+          "id": "2553f5a398eb43a9afdd9434ed292d55",
+          "submitted_at": "2026-12-07T16:01:43.446840+00:00",
+          "options": {
+            "a4": "不期而遇的夏天",
+            "a2": "是但求其爱",
+            "a1": "张氏情歌",
+            "a3": "床头床尾"
+          },
+          "label": "a4",
+          "answer": "不期而遇的夏天",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2567,
+            1442
+          ],
+          "after": [
+            2568,
+            1443
+          ]
         }
       ]
     },
@@ -11291,6 +11337,118 @@
           "after": [
             1249,
             931
+          ]
+        }
+      ]
+    },
+    "2f2ce9eec57c71ee7ac4fee833d0800cb3c83b9c753e2a5856b5842da87a4844": {
+      "question": "“寂寞”两个字在以下陈奕迅哪首歌的歌词中出现的次数最少？",
+      "attempts": [
+        {
+          "id": "701843dbe073440dab021ead0f92d1e3",
+          "submitted_at": "2026-12-07T16:02:15.188850+00:00",
+          "options": {
+            "a2": "我们都寂寞",
+            "a3": "寂寞让你更快乐",
+            "a4": "零下几分钟",
+            "a1": "忽然难过"
+          },
+          "label": "a1",
+          "answer": "忽然难过",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2568,
+            1443
+          ],
+          "after": [
+            2569,
+            1444
+          ]
+        }
+      ]
+    },
+    "d4ea81624a473ebd45e792435efae2db460282c71c4932f66a238e3b8929c33b": {
+      "question": "以下哪首歌是陈奕迅作曲的？",
+      "attempts": [
+        {
+          "id": "127235940ac547468ca79d21811e2b88",
+          "submitted_at": "2026-12-07T16:03:31.048703+00:00",
+          "options": {
+            "a1": "陪你度过漫长岁月",
+            "a3": "下周同样时间(再见)",
+            "a4": "爱上你是我眼睛的错",
+            "a2": "不如承诺来的简单"
+          },
+          "label": "a3",
+          "answer": "下周同样时间(再见)",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1252,
+            934
+          ],
+          "after": [
+            1253,
+            935
+          ]
+        }
+      ]
+    },
+    "48c92396a0e4eca21bfed3e70658f2accc8b4ecfa52d18058e9457e8e65775a8": {
+      "question": "”我们的回忆没有皱褶，你却用离开烫下句点。“是哪首歌的歌词？",
+      "attempts": [
+        {
+          "id": "ebed3694e4284e5390099eb55d842f8d",
+          "submitted_at": "2026-12-07T16:03:39.656519+00:00",
+          "options": {
+            "a1": "多少",
+            "a2": "淘汰",
+            "a4": "还要不要走",
+            "a3": "男人的错"
+          },
+          "label": "a2",
+          "answer": "淘汰",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1253,
+            935
+          ],
+          "after": [
+            1254,
+            936
+          ]
+        }
+      ]
+    },
+    "63e8a3f81372cd166a6e7a2585502ee4a79c4b5d540fa44d85ef72fd59cf5891": {
+      "question": "陈奕迅在电影《贱精先生》里饰演角色的职业是？",
+      "attempts": [
+        {
+          "id": "a59a1dd5b94149f9ab1326c9d9209647",
+          "submitted_at": "2026-12-07T16:03:47.211662+00:00",
+          "options": {
+            "a4": "保险经纪",
+            "a3": "医生",
+            "a2": "设计师",
+            "a1": "消防员"
+          },
+          "label": "a2",
+          "answer": "设计师",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1254,
+            936
+          ],
+          "after": [
+            1255,
+            937
           ]
         }
       ]
