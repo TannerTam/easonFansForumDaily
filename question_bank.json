@@ -2241,6 +2241,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "a7c04a6979e145b0a1684c3b062d1e59",
+          "submitted_at": "2026-12-08T16:04:37.598120+00:00",
+          "options": {
+            "a2": "第一个雅皮士",
+            "a3": "白色球鞋",
+            "a4": "烟味",
+            "a1": "爱是一本书"
+          },
+          "label": "a3",
+          "answer": "白色球鞋",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1256,
+            938
+          ],
+          "after": [
+            1257,
+            939
+          ]
         }
       ]
     },
@@ -3372,6 +3395,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "671ea3f58f0c4c438c8e476bd59cf5d4",
+          "submitted_at": "2026-12-08T16:04:39.000979+00:00",
+          "options": {
+            "a3": "2007",
+            "a2": "2006",
+            "a4": "2008",
+            "a1": "2005"
+          },
+          "label": "a3",
+          "answer": "2007",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1257,
+            939
+          ],
+          "after": [
+            1258,
+            940
+          ]
         }
       ]
     },
@@ -4431,6 +4477,29 @@
           "after": [
             1243,
             928
+          ]
+        },
+        {
+          "id": "37988bf3ad5b4317be50cd347f83b226",
+          "submitted_at": "2026-12-08T16:02:09.448679+00:00",
+          "options": {
+            "a2": "不能再等待",
+            "a4": "等我先说",
+            "a3": "等你爱我",
+            "a1": "今天等我来"
+          },
+          "label": "a4",
+          "answer": "等我先说",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2569,
+            1444
+          ],
+          "after": [
+            2570,
+            1445
           ]
         }
       ]
@@ -11063,6 +11132,29 @@
             1238,
             923
           ]
+        },
+        {
+          "id": "b552e0c5d30444f09af58c72c958f8f4",
+          "submitted_at": "2026-12-08T16:04:36.192614+00:00",
+          "options": {
+            "a2": "孤勇者",
+            "a4": "我们万岁",
+            "a1": "渐渐",
+            "a3": "是但求其爱"
+          },
+          "label": "a4",
+          "answer": "我们万岁",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1255,
+            937
+          ],
+          "after": [
+            1256,
+            938
+          ]
         }
       ]
     },
@@ -11449,6 +11541,62 @@
           "after": [
             1255,
             937
+          ]
+        }
+      ]
+    },
+    "e0260ca90905207367f8a640c703db868a7c10d14c7db9ff162a140f0c43071c": {
+      "question": "由陈奕迅演唱的电影《不期而遇的夏天》主题曲是？",
+      "attempts": [
+        {
+          "id": "cbba8fcc3fcf4ed4925d77eecd573d96",
+          "submitted_at": "2026-12-08T16:02:19.329187+00:00",
+          "options": {
+            "a1": "不期而遇的夏天",
+            "a2": "不期而遇",
+            "a4": "来时如夏日去也匆匆",
+            "a3": "陪你度过漫长岁月"
+          },
+          "label": "a1",
+          "answer": "不期而遇的夏天",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2570,
+            1445
+          ],
+          "after": [
+            2571,
+            1446
+          ]
+        }
+      ]
+    },
+    "a715920d3805bb3e0a8963b3e2fd2bd98d2d2863681ad70855582538166068c2": {
+      "question": "以下哪部电影不是陈奕迅和谢霆锋都有参演的？",
+      "attempts": [
+        {
+          "id": "321576e8b0894fcb9c170f894c5fdb5b",
+          "submitted_at": "2026-12-08T16:02:50.244228+00:00",
+          "options": {
+            "a3": "大佬爱美丽",
+            "a1": "十二夜",
+            "a2": "恋爱行星",
+            "a4": "薰衣草"
+          },
+          "label": "a3",
+          "answer": "大佬爱美丽",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            2571,
+            1446
+          ],
+          "after": [
+            2572,
+            1446
           ]
         }
       ]
