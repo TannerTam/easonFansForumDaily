@@ -627,6 +627,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "b745d6cfb4c740c5986abf0914bc5a13",
+          "submitted_at": "2026-12-09T16:03:16.938680+00:00",
+          "options": {
+            "a3": "说谎",
+            "a1": "淘汰",
+            "a2": "爱是一本书",
+            "a4": "真相"
+          },
+          "label": "a1",
+          "answer": "淘汰",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2574,
+            1448
+          ],
+          "after": [
+            2575,
+            1449
+          ]
         }
       ]
     },
@@ -1604,6 +1627,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "fbe3619ed07740da80d9e0da6bea2f76",
+          "submitted_at": "2026-12-09T16:06:15.730418+00:00",
+          "options": {
+            "a3": "徐荣女儿",
+            "a4": "蔡少芬女儿",
+            "a2": "何志恩女儿",
+            "a1": "郑希怡女儿"
+          },
+          "label": "a1",
+          "answer": "郑希怡女儿",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            1260,
+            941
+          ],
+          "after": [
+            1261,
+            941
+          ]
         }
       ]
     },
@@ -2354,6 +2400,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "60c4d00e2e5a470eb6db67e3745e78cb",
+          "submitted_at": "2026-12-09T16:02:37.739059+00:00",
+          "options": {
+            "a2": "我的开始在这里",
+            "a1": "原来这里没有你",
+            "a3": "我们没有在一起",
+            "a4": "我终于放开了她"
+          },
+          "label": "a3",
+          "answer": "我们没有在一起",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2572,
+            1446
+          ],
+          "after": [
+            2573,
+            1447
+          ]
         }
       ]
     },
@@ -11597,6 +11666,90 @@
           "after": [
             2572,
             1446
+          ]
+        }
+      ]
+    },
+    "9b8a49477221cb8b29ca8f1b7a05027b60bb46f575ce54de7a0e6ad1a5804913": {
+      "question": "以下哪句不是陈奕迅原唱歌曲的歌词？",
+      "attempts": [
+        {
+          "id": "79a6c7b07beb43428b281942bff8adb7",
+          "submitted_at": "2026-12-09T16:03:13.950575+00:00",
+          "options": {
+            "a1": "可是我 我相信爱",
+            "a2": "再决定今天只要相信爱",
+            "a4": "相信爱一天抵过永远",
+            "a3": "抬头吧相信爱你便能飞"
+          },
+          "label": "a4",
+          "answer": "相信爱一天抵过永远",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2573,
+            1447
+          ],
+          "after": [
+            2574,
+            1448
+          ]
+        }
+      ]
+    },
+    "32e8fa3e3f67624cebecd628fec5a75f28ad0ef163d48bad98e082eca21b7130": {
+      "question": "“爱情”两个字在以下陈奕迅哪首歌的歌词中出现的次数最多？",
+      "attempts": [
+        {
+          "id": "b80d44ad10ce48188f73513dc79151e1",
+          "submitted_at": "2026-12-09T16:05:43.436899+00:00",
+          "options": {
+            "a4": "交换爱情",
+            "a2": "爱情转移",
+            "a3": "爱情，幼稚！",
+            "a1": "因为爱情"
+          },
+          "label": "a4",
+          "answer": "交换爱情",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            1258,
+            940
+          ],
+          "after": [
+            1259,
+            940
+          ]
+        }
+      ]
+    },
+    "4ccfe4889cb18ddc08578f6654d11f0a4956af7b270af4f16c9d76e85a545b08": {
+      "question": "”曾迷途才怕追不上满街赶路人。“是哪首歌的歌词？",
+      "attempts": [
+        {
+          "id": "1993b5910f2f4fc788f375ed2e995f83",
+          "submitted_at": "2026-12-09T16:06:01.612829+00:00",
+          "options": {
+            "a3": "人车志",
+            "a1": "一个旅人",
+            "a2": "任我行",
+            "a4": "人生马拉松"
+          },
+          "label": "a2",
+          "answer": "任我行",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1259,
+            940
+          ],
+          "after": [
+            1260,
+            941
           ]
         }
       ]
