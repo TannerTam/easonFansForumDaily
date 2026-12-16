@@ -1,5 +1,6 @@
 from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
+from selenium.webdriver.firefox.service import Service as FirefoxService
 from selenium.webdriver.common.by import By
 from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.support.ui import WebDriverWait
@@ -56,16 +57,15 @@ def login(driver):
 
         # code = pytesseract.image_to_string(image)
         # print(f"识别的验证码: {code.strip()}")
-        time.sleep(1)
-
         # input_box = driver.find_element(By.ID, "intext")
         # input_box.send_keys(code)
 
         # 填写登录表单
-        WebDriverWait(driver, 10).until(
-            EC.presence_of_element_located((By.NAME, "username"))
+        # 站点的访问检查会自动刷新，等登录表单可见后再填写。
+        username_input = WebDriverWait(driver, 30).until(
+            EC.visibility_of_element_located((By.NAME, "username"))
         )
-        driver.find_element(By.NAME, "username").send_keys(username)
+        username_input.send_keys(username)
         driver.find_element(By.NAME, "password").send_keys(password)
         driver.find_element(By.NAME, "loginsubmit").click()
 
@@ -77,78 +77,48 @@ def login(driver):
         return True
 
     except Exception as e:
-        print(f"登录过程中出现错误")
-        # return e
-        # driver.quit()
+        if isinstance(e, TimeoutException) and driver.title == "attackevasive_4_subject":
+            print("论坛仍停留在访问检查页，未能进入登录表单。")
+        else:
+            print(f"登录过程中出现错误（{type(e).__name__}）。")
+        return False
+
+def read_signin_status(driver):
+    soup = BeautifulSoup(driver.page_source, "html.parser")
+    text = soup.get_text(" ", strip=True)
+    if "您今天还没有签到" in text:
+        return "pending"
+    if re.search(r"(?:今天|今日)\s*已(?:经)?\s*签到", text):
+        return "signed"
+    for status in soup.select(".font"):
+        if re.fullmatch(r"您的签到排名\s*[:：]\s*\d+", status.get_text(" ", strip=True)):
+            return "signed"
+    if "插件不存在或已关闭" in text:
+        return "unavailable"
+    return None
+
 
 def signin(driver):
-    # 导航到签到页面
-    driver.get("https://www.easonfans.com/forum/plugin.php?id=dsu_paulsign:sign")
-    
-    # 检查是否有徽章弹窗
+    driver.get("https://www.easonfans.com/forum/plugin.php?id=k_misign:sign")
+    wait = WebDriverWait(driver, 30)
     try:
-        badge_element = WebDriverWait(driver, 5).until(
-            EC.presence_of_element_located((By.ID, "fwin_badgewin_7ree"))
-        )
-        if badge_element:
-            print("徽章弹窗出现，准备领取徽章。")
-            # 打开徽章领取页面
-            driver.get("https://www.easonfans.com/forum/plugin.php?id=badge_7ree:badge_7ree&code=1")
+        status = wait.until(read_signin_status)
+        if status == "signed":
+            print("今天已签到。")
+            return
+        if status == "unavailable":
+            print("论坛提示签到插件不存在或已关闭，跳过签到。")
+            return
 
-            
-            button = driver.find_element("css selector", 'a[href*="plugin.php?id=badge_7ree"]')
-            before_click_content = driver.page_source  # 记录点击前页面内容
-            button.click()  # 点击领取按钮
-            WebDriverWait(driver, 5).until(
-                EC.staleness_of(badge_element)  # 等待元素失效（通常意味着页面刷新）
-            )
-            after_click_content = driver.page_source  # 记录点击后页面内容
-
-            if before_click_content != after_click_content:
-                print("徽章领取成功！")
-            else:
-                print("徽章领取失败。")
-
+        button = wait.until(EC.element_to_be_clickable(
+            (By.CSS_SELECTOR, '#JD_sign[href*="operation=qiandao"]')
+        ))
+        button.click()
+        # 插件通过 AJAX 签到，随后刷新页面。
+        wait.until(lambda current: read_signin_status(current) == "signed")
+        print("签到成功！")
     except TimeoutException:
-        print("没有徽章弹窗。")
-    
-    # 导航到签到页面
-    driver.get("https://www.easonfans.com/forum/plugin.php?id=dsu_paulsign:sign")
-    
-    # 开始签到流程
-    try:
-        # 检查是否已经签到或签到未开始
-        message_element = WebDriverWait(driver, 10).until(
-            EC.presence_of_element_located((By.XPATH, "//h1[contains(text(), '您今天已经签到过了或者签到时间还未开始')]"))
-        )
-        print("今天已签到或签到未开始。")
-    except TimeoutException:
-        # 签到按钮可点击，开始签到流程
-        try:
-            WebDriverWait(driver, 10).until(
-                EC.element_to_be_clickable((By.XPATH, "//a[@onclick=\"showWindow('qwindow', 'qiandao', 'post', '0');return false\"]"))
-            )
-
-            # 点击签到触发元素
-            li_element = driver.find_element(By.ID, "kx")
-            li_element.click()
-
-            radio_button = driver.find_element(By.CSS_SELECTOR, "input[type='radio'][name='qdmode'][value='3']")
-            radio_button.click()
-
-            link = driver.find_element(By.XPATH, "//a[@onclick=\"showWindow('qwindow', 'qiandao', 'post', '0');return false\"]")
-            link.click()
-
-            # 重新检查是否签到成功
-            try:
-                WebDriverWait(driver, 10).until(
-                    EC.presence_of_element_located((By.XPATH, "//h1[contains(text(), '您今天已经签到过了或者签到时间还未开始')]"))
-                )
-                print("签到成功！")
-            except TimeoutException:
-                print("签到失败。")
-        except Exception as e:
-            print(f"签到过程中出现错误。")
+        print("未能确认签到状态。")
 
 
 def question(driver):
@@ -162,7 +132,7 @@ def question(driver):
     driver.get(base_url)
     try:
         WebDriverWait(driver, 10).until(
-            EC.presence_of_element_located((By.ID, "inner"))
+            lambda current: read_question_progress(current.page_source)
         )
     except Exception as e:
         print(f"页面加载失败: {e}")
@@ -180,8 +150,8 @@ def question(driver):
         driver.get(base_url)
         try:
             # 等待参与次数元素出现
-            participated_element = WebDriverWait(driver, 10).until(
-                EC.presence_of_element_located((By.ID, "inner"))
+            participated, total = WebDriverWait(driver, 10).until(
+                lambda current: read_question_progress(current.page_source)
             )
         except Exception as e:
             print(f"页面加载失败: {e}")
@@ -195,8 +165,6 @@ def question(driver):
                 print("无法确认提交结果，已保留记录并停止本次答题，避免重复提交。")
                 break
 
-        matches = re.search(r"\((\d+)/(\d+)\)", participated_element.text)
-        participated, total = map(int, matches.groups())
         # 答题成功：当前 participated 比上一轮 +1 时，重置 API 计数
         if previous_participated >= 0 and participated == previous_participated + 1:
             _api_call_count = 0
@@ -225,10 +193,22 @@ def question(driver):
             pending_attempt = answer_question(driver, participated, _api_call_count, bank, MAX_API_CALLS)
             if pending_attempt is None:
                 break
-        except Exception as e:
-            print(f"答题第{participated+1}题过程中出现错误，正在重试。")
-            sleep(5)
-            continue
+        except TimeoutException:
+            print(f"第 {participated + 1} 题的选项或提交按钮未就绪，停止本次答题。")
+            break
+        except ValueError as e:
+            print(f"无法读取第 {participated + 1} 题：{e}")
+            break
+
+
+def read_question_progress(html):
+    soup = BeautifulSoup(html, 'html.parser')
+    text = soup.get_text(' ', strip=True)
+    match = re.search(r"已答题\s*\(\s*(\d+)\s*/\s*(\d+)\s*\)", text)
+    if match is None and (legacy_progress := soup.find(id="inner")):
+        match = re.search(r"\((\d+)/(\d+)\)", legacy_progress.get_text())
+    if match is not None:
+        return tuple(map(int, match.groups()))
 
 def read_answer_stats(html):
     text = BeautifulSoup(html, 'html.parser').get_text(' ', strip=True)
@@ -375,15 +355,20 @@ def check_free_lottery(driver):
     driver.get("https://www.easonfans.com/forum/plugin.php?id=gplayconstellation:front")
     try:
         # 等待并检查是否还有剩余的免费抽奖次数
-        message_element = WebDriverWait(driver, 10).until(
-            EC.presence_of_element_located((By.XPATH, "//span[contains(text(), '今日剩余免费次数：0次')]"))
+        remaining = WebDriverWait(driver, 10).until(
+            lambda current: re.search(r"今日剩余免费次数\s*[:：]\s*(\d+)\s*次",
+                                      BeautifulSoup(current.page_source, 'html.parser').get_text(' ', strip=True))
         )
-        return False  # 没有剩余免费抽奖次数
-    except:
-        return True  # 还有剩余免费抽奖次数
+        return int(remaining.group(1)) > 0
+    except TimeoutException:
+        return None
 
 def lottery(driver):
-    if not check_free_lottery(driver):
+    free_lottery = check_free_lottery(driver)
+    if free_lottery is None:
+        print("无法确认免费抽奖次数，跳过抽奖。")
+        return
+    if not free_lottery:
         print("今天已免费抽奖。")
         return
 
@@ -397,8 +382,11 @@ def lottery(driver):
         sleep(5)  # 等待抽奖结果
 
         # 重新检查是否抽奖成功
-        if not check_free_lottery(driver):
+        free_lottery = check_free_lottery(driver)
+        if free_lottery is False:
             print("免费抽奖成功！")
+        elif free_lottery is None:
+            print("无法确认抽奖结果。")
         else:
             print("免费抽奖失败。")
     except Exception as e:
@@ -460,9 +448,24 @@ def capture_output(func, tee=False):
         sys.stdout = sys.__stdout__
     return buffer.getvalue()
     
-def merge(headless: bool, local: bool, chromedriver_path: str):
+def merge(headless: bool, local: bool, chromedriver_path: str, firefox: bool = False):
     global username, password, mail_user, mail_pass
 
+    if firefox:
+        options = webdriver.FirefoxOptions()
+        if headless:
+            options.add_argument("-headless")
+        driver = webdriver.Firefox(
+            service=FirefoxService(executable_path=shutil.which("geckodriver")),
+            options=options,
+        )
+    else:
+        driver = make_chrome_driver(headless, chromedriver_path)
+
+    run_missions(driver, local)
+
+
+def make_chrome_driver(headless, chromedriver_path):
     # 模拟浏览器打开网站
     chrome_options = webdriver.ChromeOptions()
     if headless:
@@ -476,8 +479,10 @@ def merge(headless: bool, local: bool, chromedriver_path: str):
     chrome_options.add_argument('--disable-default-apps')
     
     service = Service(executable_path=chromedriver_path)
-    driver = webdriver.Chrome(service=service, options=chrome_options)
+    return webdriver.Chrome(service=service, options=chrome_options)
 
+
+def run_missions(driver, local):
     beijing_tz = timezone(timedelta(hours=8))
     now_str = datetime.now(beijing_tz).strftime("%Y-%m-%d %H:%M:%S")
     if local:
@@ -485,21 +490,25 @@ def merge(headless: bool, local: bool, chromedriver_path: str):
     else:
         print(f"=== Script for {username} started at {now_str} remotely===")
 
-    login_success = False
-    while not login_success:
-        login_success = login(driver)
-        if login_success:
-            break
+    try:
+        for attempt in range(3):
+            if login(driver):
+                break
+            if attempt < 2:
+                print("重新尝试登录...")
+                sleep(5)
         else:
-            print("重新尝试登录...")
-            sleep(5)
-    initial_money = getMoney(driver)
-    signin(driver)
-    question(driver)
-    lottery(driver)
-    final_money = getMoney(driver)
-    print(f"金钱变化：{initial_money} -> {final_money}。")
-    driver.quit()
+            print("登录三次均未成功，结束本次任务。")
+            return
+
+        initial_money = getMoney(driver)
+        signin(driver)
+        question(driver)
+        lottery(driver)
+        final_money = getMoney(driver)
+        print(f"金钱变化：{initial_money} -> {final_money}。")
+    finally:
+        driver.quit()
 
 def main():
     global username, password, mail_user, mail_pass, api_key
@@ -507,7 +516,12 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--local', action='store_true', help='Use local config and chromedriver path')
     parser.add_argument('--headless', action='store_true', help='Enable headless mode')
+    parser.add_argument('--firefox', action='store_true', help='Use Firefox and geckodriver')
+    parser.add_argument('--account', type=int, choices=(1, 2), default=1,
+                        help='Select a local account from config.json')
     args = parser.parse_args()
+    if args.account == 2 and not args.local:
+        parser.error("--account 2 requires --local")
     # args.local = True
     # 配置加载
     try:
@@ -516,7 +530,9 @@ def main():
             linux_driver_dir = os.path.join(base_dir, "chromedriver-linux64")
             win_driver_dir = os.path.join(base_dir, "chromedriver-win64")
 
-            if os.path.exists(linux_driver_dir):
+            if args.firefox:
+                chromedriver_path = None
+            elif os.path.exists(linux_driver_dir):
                 chromedriver_path = os.path.join(linux_driver_dir, "chromedriver")
             elif os.path.exists(win_driver_dir):
                 chromedriver_path = os.path.join(win_driver_dir, "chromedriver.exe")
@@ -526,8 +542,15 @@ def main():
             config_path = os.path.join(base_dir, "config.json")
             with open(config_path, 'r') as f:
                 config = json.load(f)
-            username = config['USERNAME']
-            password = config['PASSWORD']
+            if args.account == 2:
+                username = config['USERNAME2']
+                password = config['PASSWORD2']
+            elif 'USERNAME' in config or 'PASSWORD' in config:
+                username = config['USERNAME']
+                password = config['PASSWORD']
+            else:
+                username = config['USERNAME1']
+                password = config['PASSWORD1']
             mail_user = config['MAIL_USERNAME']
             mail_pass = config['MAIL_PASSWORD']
             api_key = config['API_KEY']
@@ -542,7 +565,8 @@ def main():
         raise Exception(f"Missing required configuration: {e}")
 
     # merge(headless=args.headless, local=args.local, chromedriver_path=chromedriver_path)
-    merge_fn = partial(merge, headless=args.headless, local=args.local, chromedriver_path=chromedriver_path)
+    merge_fn = partial(merge, headless=args.headless, local=args.local,
+                       chromedriver_path=chromedriver_path, firefox=args.firefox)
     # local 模式下 tee=True：print 实时显示在控制台，同时写入缓冲区用于发邮件
     output_message = capture_output(merge_fn, tee=args.local)
     sendEmail(output_message)

@@ -13,7 +13,7 @@ OPTIONS = [('a1', 'First album'), ('a2', 'Second album'), ('a3', 'Third album'),
 
 def page(answered=10, correct=6, participated=0, options=OPTIONS):
     return (
-        f'<div id="inner">({participated}/1)</div>'
+        f'<div>{participated + 1} / 1</div><span>已答题 ({participated}/1)</span>'
         f'<div>累计答题：<span>{answered}</span> 累计答对: <span>{correct}</span></div>'
         '<font><b>【题目】</b> Which album?</font>'
         + ''.join(f'<div class="qs_option"><input id="{label}">{label}. {text}</div>' for label, text in options)
@@ -176,6 +176,26 @@ class QuestionBankTests(unittest.TestCase):
     def test_stats_accept_nested_markup_and_missing_is_unknown(self):
         self.assertEqual(mission.read_answer_stats(page()), [10, 6])
         self.assertIsNone(mission.read_answer_stats('<div>请登录</div>'))
+
+    def test_question_progress_accepts_legacy_and_current_markup(self):
+        self.assertEqual(mission.read_question_progress(page(participated=1)), (1, 1))
+        self.assertEqual(mission.read_question_progress('<div id="inner">(2/3)</div>'), (2, 3))
+        self.assertIsNone(mission.read_question_progress('<div>1 / 3</div>'))
+
+    def test_signin_uses_new_plugin_and_waits_for_confirmation(self):
+        driver = Driver()
+        driver.page_source = '<div class="font">您今天还没有签到</div>'
+        with patch.object(driver, 'get') as get, patch.object(driver, 'find_element') as find:
+            button = find.return_value
+            button.is_displayed.return_value = True
+            button.is_enabled.return_value = True
+            button.click.side_effect = lambda: setattr(
+                driver, 'page_source', '<div class="font">您的签到排名：1814</div>'
+            )
+            mission.signin(driver)
+            mission.signin(driver)
+        get.assert_called_with("https://www.easonfans.com/forum/plugin.php?id=k_misign:sign")
+        button.click.assert_called_once()
 
     def test_option_prefixes_are_removed_but_english_words_are_kept(self):
         driver = Driver()
