@@ -1756,6 +1756,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "c51600742ce54737b17638ee4280cd0a",
+          "submitted_at": "2026-12-16T08:52:03.077810+00:00",
+          "options": {
+            "a4": "笑死朕",
+            "a1": "不死传说",
+            "a2": "死性不改",
+            "a3": "怕死"
+          },
+          "label": "a2",
+          "answer": "死性不改",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1263,
+            942
+          ],
+          "after": [
+            1264,
+            943
+          ]
         }
       ]
     },
@@ -9518,6 +9541,29 @@
             1207,
             894
           ]
+        },
+        {
+          "id": "c1ceed9a1ff44db699cb54a2db738fe9",
+          "submitted_at": "2026-12-16T08:48:45.039995+00:00",
+          "options": {
+            "a3": "一个人",
+            "a2": "喜欢一个人",
+            "a4": "与我常在",
+            "a1": "他一个人"
+          },
+          "label": "a1",
+          "answer": "他一个人",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2576,
+            1450
+          ],
+          "after": [
+            2577,
+            1451
+          ]
         }
       ]
     },
@@ -10567,6 +10613,29 @@
           "after": [
             1222,
             908
+          ]
+        },
+        {
+          "id": "ef3fc68d62e0418181740b5761dd925f",
+          "submitted_at": "2026-12-16T08:48:42.930061+00:00",
+          "options": {
+            "a3": "5",
+            "a4": "6",
+            "a1": "3",
+            "a2": "4"
+          },
+          "label": "a2",
+          "answer": "4",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2575,
+            1449
+          ],
+          "after": [
+            2576,
+            1450
           ]
         }
       ]
@@ -11750,6 +11819,90 @@
           "after": [
             1260,
             941
+          ]
+        }
+      ]
+    },
+    "03a7d76da40d2151f79b2dffc2d1eb37c18ea68785ed6a2170cb089766b18934": {
+      "question": "2003年他成为了第几个拿到台湾金曲奖“最佳国语男演唱人”的香港歌手？",
+      "attempts": [
+        {
+          "id": "e9ea38ea1e32481cbeb44bc679fe2a38",
+          "submitted_at": "2026-12-16T08:48:54.789720+00:00",
+          "options": {
+            "a4": "第四个",
+            "a3": "第三个",
+            "a2": "第二个",
+            "a1": "第一个"
+          },
+          "label": "a2",
+          "answer": "第二个",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2577,
+            1451
+          ],
+          "after": [
+            2578,
+            1452
+          ]
+        }
+      ]
+    },
+    "406a5c7f78d705f1d89bca36026a9db2d512db3fdfc4ef47110cc5fc01f12226": {
+      "question": "Eason出埠去到酒店，第一时间会做啲咩？",
+      "attempts": [
+        {
+          "id": "1695918e15144c2e96081cf22711493f",
+          "submitted_at": "2026-12-16T08:51:55.594294+00:00",
+          "options": {
+            "a3": "葛优躺沙发",
+            "a2": "趴在床上",
+            "a1": "参观厕所",
+            "a4": "看窗外风景"
+          },
+          "label": "a4",
+          "answer": "看窗外风景",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            1261,
+            941
+          ],
+          "after": [
+            1262,
+            941
+          ]
+        }
+      ]
+    },
+    "8f7b154eaf6a5bdec8eefedb9ade8bf2c404c17bb80dcd96ae08927e519629e3": {
+      "question": "以下哪首歌是陈奕迅作曲的？",
+      "attempts": [
+        {
+          "id": "26e6e52f9f8d4eeeab925cb3a51e8567",
+          "submitted_at": "2026-12-16T08:52:01.333855+00:00",
+          "options": {
+            "a1": "新美人主义",
+            "a4": "新广告歌",
+            "a2": "新生活",
+            "a3": "新的世界"
+          },
+          "label": "a2",
+          "answer": "新生活",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1262,
+            941
+          ],
+          "after": [
+            1263,
+            942
           ]
         }
       ]
