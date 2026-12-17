@@ -24,11 +24,22 @@ function showAnswer(item) {
   for (const option of item.options) {
     const state = option.correct === true ? 'correct' : option.correct === false ? 'wrong' : 'unknown';
     const row = element('div', `option ${state}`);
+    const sourced = state === 'unknown' && option === item.answerHint?.option;
     const status = element('span', 'option-state');
     status.append(element('b', '', state === 'correct' ? '✓' : state === 'wrong' ? '×' : '—'),
-      element('span', '', state === 'correct' ? '正确' : state === 'wrong' ? '错误' : '未验证'));
+      element('span', '', state === 'correct' ? '正确' : state === 'wrong' ? '错误' : sourced ? '有出处 · 未判分' : '未验证'));
     row.append(element('span', 'option-label', option.label.toUpperCase()), element('span', 'option-text', option.text), status);
     options.append(row);
+  }
+  if (item.answerHint) {
+    const note = element('div', 'library-note');
+    const link = element('a', '', '查看出处 ↗');
+    link.href = item.answerHint.sourceUrl;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.style.textDecoration = 'underline';
+    note.append('资料支持此选项，尚无论坛判分。', link);
+    options.append(note);
   }
   dialog.showModal();
 }
@@ -50,7 +61,8 @@ function render() {
     const hasCorrect = item.correctOptions.length > 0;
     const bottom = element('div', 'card-bottom');
     bottom.append(element('span', `answer-preview${hasCorrect ? '' : ' only-wrong'}`, hasCorrect
-      ? item.correctOptions.map(option => option.text).join(' / ') : `已排除 ${item.wrongOptions.length} 个错误选项`),
+      ? item.correctOptions.map(option => option.text).join(' / ') : item.answerHint
+        ? `资料答案：${item.answerHint.option.text}（未判分）` : `已排除 ${item.wrongOptions.length} 个错误选项`),
     element('span', 'card-arrow', '↗'));
     card.append(element('h3', '', item.question), bottom);
     card.addEventListener('click', () => showAnswer(item));
