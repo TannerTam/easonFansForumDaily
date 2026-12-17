@@ -1734,6 +1734,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "b0ac36811e2145e1bdfd1d821950d17b",
+          "submitted_at": "2026-12-17T03:31:41.254792+00:00",
+          "options": {
+            "a3": "黑洞",
+            "a4": "床上的黑洞",
+            "a1": "黑色幽默",
+            "a2": "黑面"
+          },
+          "label": "a1",
+          "answer": "黑色幽默",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2579,
+            1453
+          ],
+          "after": [
+            2580,
+            1454
+          ]
         }
       ]
     },
@@ -3247,6 +3270,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "8a33f79dfcb045efb50c2b737ae5aded",
+          "submitted_at": "2026-12-17T03:31:42.798202+00:00",
+          "options": {
+            "a2": "沼气",
+            "a4": "宠爱",
+            "a3": "乐园",
+            "a1": "倒带"
+          },
+          "label": "a1",
+          "answer": "倒带",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2580,
+            1454
+          ],
+          "after": [
+            2581,
+            1455
+          ]
         }
       ]
     },
@@ -5914,6 +5960,29 @@
             2432,
             1340
           ]
+        },
+        {
+          "id": "4ea71159236c45bbb52a2a0649d397e5",
+          "submitted_at": "2026-12-17T03:31:39.580294+00:00",
+          "options": {
+            "a4": "敬烟",
+            "a1": "渐渐",
+            "a3": "海里睡人",
+            "a2": "龙舌兰"
+          },
+          "label": "a3",
+          "answer": "海里睡人",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2578,
+            1452
+          ],
+          "after": [
+            2579,
+            1453
+          ]
         }
       ]
     },
@@ -6896,6 +6965,29 @@
           "after": [
             2449,
             1354
+          ]
+        },
+        {
+          "id": "0f09741fdcaf4903accf03fec6fafd4d",
+          "submitted_at": "2026-12-17T03:32:50.937836+00:00",
+          "options": {
+            "a3": "6首粤语和2首国语",
+            "a2": "6首粤语、1首国语、1首英语",
+            "a4": "一半粤语和一半国语",
+            "a1": "5首粤语和3首国语"
+          },
+          "label": "a3",
+          "answer": "6首粤语和2首国语",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1266,
+            944
+          ],
+          "after": [
+            1267,
+            945
           ]
         }
       ]
@@ -11400,6 +11492,29 @@
             2557,
             1433
           ]
+        },
+        {
+          "id": "3ef60e04fdaf470b8be6e4b386ff0ab6",
+          "submitted_at": "2026-12-17T03:32:49.512075+00:00",
+          "options": {
+            "a4": "新的世界",
+            "a1": "新美人主义",
+            "a3": "新广告歌",
+            "a2": "新曲+精选"
+          },
+          "label": "a2",
+          "answer": "新曲+精选",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1265,
+            943
+          ],
+          "after": [
+            1266,
+            944
+          ]
         }
       ]
     },
@@ -11909,6 +12024,34 @@
           "after": [
             1263,
             942
+          ]
+        }
+      ]
+    },
+    "195dc5fa0c9169332a2482a4d6e1787f0f0ff1e04ab7021652e88b68b52088fe": {
+      "question": "以下哪首歌的歌词中含有”K歌之王“",
+      "attempts": [
+        {
+          "id": "078d18a04bdc48f0ae4da6d932b30479",
+          "submitted_at": "2026-12-17T03:32:47.324093+00:00",
+          "options": {
+            "a4": "我也不会那么做",
+            "a3": "淘汰",
+            "a2": "冤家",
+            "a1": "Good Times"
+          },
+          "label": "a4",
+          "answer": "我也不会那么做",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            1264,
+            943
+          ],
+          "after": [
+            1265,
+            943
           ]
         }
       ]
