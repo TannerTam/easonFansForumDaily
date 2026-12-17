@@ -220,7 +220,7 @@ def read_answer_stats(html):
 
 
 def answer_question(driver, question_number, option_index=0, bank=None, max_api_calls=3):
-    """优先复用正确答案，否则排除已知错误选项后沿用原 API 和备选逻辑。"""
+    """优先复用正确答案，其次选择有出处的线索，最后使用 API 和备选逻辑。"""
     if bank is None:
         bank = QuestionBank()
     question_text, options = extract_question(driver)
@@ -229,6 +229,11 @@ def answer_question(driver, question_number, option_index=0, bank=None, max_api_
     if label is not None:
         print(f"命中题库正确答案: {label}")
     else:
+        label = bank.lookup_hint(question_text, options, remaining)
+        if label is not None:
+            source = "answer_hint"
+            print(f"使用有出处但尚未判分的答案: {label}")
+    if label is None:
         if not remaining:
             print("当前题目的所有选项均有错误记录，停止答题，请检查题库。")
             return None
