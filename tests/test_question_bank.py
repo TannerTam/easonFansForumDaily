@@ -5,7 +5,7 @@ import unittest
 from unittest.mock import patch
 
 import dailyMission as mission
-from question_bank import QuestionBank
+from question_bank import QuestionBank, question_key
 
 
 OPTIONS = [('a1', 'First album'), ('a2', 'Second album'), ('a3', 'Third album'), ('a4', 'Fourth album')]
@@ -95,6 +95,41 @@ class QuestionBankTests(unittest.TestCase):
         self.assertEqual(driver.selected, 'a1')
         self.assertEqual(attempt['answer'], 'Second album')
         self.assertEqual(attempt['source'], 'question_bank')
+
+    def set_sourced_hint(self, label):
+        key = question_key('Which album?', OPTIONS)
+        entry = self.bank.data['questions'].setdefault(key, {'question': 'Which album?', 'attempts': []})
+        entry['answer_hint'] = {
+            'answer': dict(OPTIONS)[label], 'status': 'unverified', 'source_url': 'https://example.org/source',
+        }
+
+    def test_sourced_hint_is_reused_by_text_without_api_or_pregrading(self):
+        self.set_sourced_hint('a2')
+        mission._api_call_count = 3
+        reordered = [('a1', 'Second album'), ('a2', 'First album'), *OPTIONS[2:]]
+        driver = Driver(options=reordered)
+        with patch.object(mission, 'get_answer_from_api') as api:
+            attempt = mission.answer_question(driver, 0, bank=self.bank)
+        api.assert_not_called()
+        self.assertEqual(driver.selected, 'a1')
+        self.assertEqual(attempt['source'], 'answer_hint')
+        self.assertIsNone(attempt['correct'])
+
+    def test_forum_correct_answer_beats_sourced_hint(self):
+        self.set_sourced_hint('a2')
+        self.remember('a3', True)
+        with patch.object(mission, 'get_answer_from_api') as api:
+            attempt = mission.answer_question(Driver(), 0, bank=self.bank)
+        api.assert_not_called()
+        self.assertEqual((attempt['label'], attempt['source']), ('a3', 'question_bank'))
+
+    def test_sourced_hint_rejected_by_forum_is_not_reused(self):
+        self.set_sourced_hint('a2')
+        self.remember('a2', False)
+        with patch.object(mission, 'get_answer_from_api', return_value='a4') as api:
+            attempt = mission.answer_question(Driver(), 0, bank=self.bank)
+        self.assertNotIn('Second album', api.call_args.args[0])
+        self.assertEqual((attempt['label'], attempt['source']), ('a4', 'api'))
 
     def test_wrong_answer_excluded_from_prompt_and_fallback(self):
         self.remember('a1', False)
