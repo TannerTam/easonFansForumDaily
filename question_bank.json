@@ -7871,7 +7871,13 @@
             1362
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "澳网这里有我在，我在澳网等你来",
+        "status": "unverified",
+        "source_url": "https://weibo.com/tv/show/1034:5261121192656899",
+        "source_note": "澳网官方访谈约01:48–02:24逐条列举大满贯、日照使视野清楚、空间感让人放松；题目问没列为理由的一项。"
+      }
     },
     "8220621c3d4b641ed117c8f59e13a407ba9d7e5d06331da767d40b948d84cd58": {
       "question": "下列哪部广播剧是陈奕迅和谢霆锋声演的？",
@@ -8328,7 +8334,13 @@
             906
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "《好久不见》：我来到你的城市，走过你来时的路",
+        "status": "unverified",
+        "source_url": "https://weibo.com/tv/show/1034:5261121192656899",
+        "source_note": "澳网官方访谈约00:20，本人接着题目说出《好久不见》的开头，画面有字幕。"
+      }
     },
     "b8f64f0eb24b65fdf424c48eb48a55ed2a2aecd4d8e3fb78863d18738ba0d8e6": {
       "question": "（陈奕迅采访回答）开演唱会的准备期最喜欢的运动是什么？",
