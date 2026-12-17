@@ -11853,6 +11853,12 @@
     },
     "406a5c7f78d705f1d89bca36026a9db2d512db3fdfc4ef47110cc5fc01f12226": {
       "question": "Eason出埠去到酒店，第一时间会做啲咩？",
+      "answer_hint": {
+        "answer": "参观厕所",
+        "status": "unverified",
+        "source_url": "https://easonfans.com/forum/forum.php?mod=viewthread&tid=34886",
+        "source_note": "2023-07-20 神經研究所论坛回复的冷知识列表第 14 题；未获每日答题系统判定。"
+      },
       "attempts": [
         {
           "id": "1695918e15144c2e96081cf22711493f",
