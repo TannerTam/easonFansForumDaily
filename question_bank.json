@@ -106,7 +106,13 @@
             872
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "9",
+        "status": "unverified",
+        "source_url": "https://zh.wikipedia.org/wiki/叱咤樂壇流行榜頒獎典禮",
+        "source_note": "历年至尊唱片奖名单：1998、1999、2001、2002、2005、2007、2009、2010、2013，共九次。"
+      }
     },
     "c1fe2f35c6d2e2e4dfae7bb2b8569963b78bc97f23a6c40c0a7c50adf6d1548b": {
       "question": "以下哪首歌是陈奕迅作曲的？",
@@ -673,7 +679,13 @@
           "before": null,
           "after": null
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "比哭更可悲",
+        "status": "unverified",
+        "source_url": "https://music-tw.line.me/track/6918245001",
+        "source_note": "出自陈柏宇《你瞒我瞒》；其余三句见陈奕迅《一切还好》《马利奥派对》《冲口而出》。"
+      }
     },
     "3a658bbbefe4e04245af8431134d17e4f1cdf92f04659bd66ff00bcdd8586919": {
       "question": "电视剧《冲上云霄》的主题曲是？",
@@ -1040,7 +1052,13 @@
           "before": null,
           "after": null
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "总括来说我是一个乐观的人",
+        "status": "unverified",
+        "source_url": "https://www.sohu.com/a/994245901_120453204",
+        "source_note": "同集回顾引述他总结自己是一个乐观的人。"
+      }
     },
     "6d43f68624b6ccc170542c5087da589732321f8283759704cda7623aae9bcced": {
       "question": "以下哪首不是陈奕迅的歌？",
@@ -1545,7 +1563,13 @@
           "before": null,
           "after": null
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "杀手",
+        "status": "unverified",
+        "source_url": "https://www.am730.com.hk/娛樂/1028855/",
+        "source_note": "商台森美节目访问报道明确说他想演台词、动作不多的杀手。"
+      }
     },
     "912db885d2983bbaf71d0ef3330eda08d3f84b1b3d69da05898693d21929dc0a": {
       "question": "陈奕迅当年参加新秀歌唱大赛的参赛者编号是？",
@@ -1651,7 +1675,13 @@
             941
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "何志恩女儿",
+        "status": "unverified",
+        "source_url": "https://orientaldaily.on.cc/cnt/news/20090623/00176_003.html",
+        "source_note": "报道明确称陈奕迅是何志恩女儿的契爷。"
+      }
     },
     "cc5c987e61e26404c567bc29ed842badbfd4e38798894edae109b4702a536209": {
       "question": "陈奕迅留学英国期间修读的是Kingston University的什么院系？",
@@ -2492,7 +2522,13 @@
           "before": null,
           "after": null
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "《巨星儿歌》-我的理想",
+        "status": "unverified",
+        "source_url": "https://chord4.com/article_s/72",
+        "source_note": "《The Do Show》回顾出道录制的《我的理想》；《游离份子》是首张个人专辑内最早录制的歌。"
+      }
     },
     "2d96c09ced96f895d09a9e77b8bbe3898010b73f84cea774a2060170f6a59206": {
       "question": "“寂寞”两个字在以下陈奕迅哪首歌的歌词中出现的次数最多？",
@@ -3100,7 +3136,13 @@
             862
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "饮品",
+        "status": "unverified",
+        "source_url": "https://www.easonfans.com/forum/forum.php?mod=viewthread&tid=34775",
+        "source_note": "同一论坛的同题答复给出饮品；非系统判分。"
+      }
     },
     "df2043c148a242f601b057fd1905999184a23ad154a6cee28ef7fcc29eb9226e": {
       "question": "以下哪张专辑不是2006年发行的？",
@@ -3161,7 +3203,13 @@
           "before": null,
           "after": null
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "包升职晋升机会",
+        "status": "unverified",
+        "source_url": "https://www.easonfans.com/forum/forum.php?mod=viewthread&tid=34775",
+        "source_note": "同一论坛的同题答复给出升职、晋升机会；非系统判分。"
+      }
     },
     "b2a4b6453145093f93e75bdefb50682bc9e5bbd88540e1f6555b44e9e9a0fd10": {
       "question": "以下哪首歌的歌词中不含有“啤酒”？",
@@ -3422,7 +3470,13 @@
             1381
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "陈英俊——20金币",
+        "status": "unverified",
+        "source_url": "https://www.easonfans.com/forum/forum.php?mod=viewthread&tid=56729",
+        "source_note": "论坛徽章证实所长对应100金钱；尘大师和吹神两组已被判不是错误配对，故余此项。"
+      }
     },
     "0f4bad1b23679ec502546a50e4758b278f4bd1a3f00ae3b8a26948b2049f2f67": {
       "question": "以下哪首不是陈奕迅的歌？",
@@ -3708,7 +3762,13 @@
           "before": null,
           "after": null
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "蓝色",
+        "status": "unverified",
+        "source_url": "https://www.sina.cn/news/detail/4844841034856766.html",
+        "source_note": "巡演官方微博将蓝色列在12月9日开场日起发售。"
+      }
     },
     "cc70d45e56a3b46f04947cf73291dc183971e26df95d509b8608c8e0eedd52ae": {
       "question": "陈咏谦为《我们万岁》填写过3份歌词，除了《我们万岁》、《希望》，还有一版是？",
@@ -4079,7 +4139,13 @@
           "before": null,
           "after": null
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "破坏王",
+        "status": "unverified",
+        "source_url": "https://www.mulanci.org/lyric/tl170423/",
+        "source_note": "香港实体版歌词与数码版 https://music-tw.line.me/track/1569986002 对照，副歌等处有不同措辞。"
+      }
     },
     "d3e4f513ad340051a46e7b407e28e4283cf1986cb5d2698a02e7cf4c68bb3281": {
       "question": "陈奕迅为了宣传《C’mon in~》开办的音乐会首站在哪里？",
@@ -5803,7 +5869,13 @@
             1338
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "美酒 那独自醉 佳人 那落下泪",
+        "status": "unverified",
+        "source_url": "https://www.kugou.com/song-36/gefq2b5.html",
+        "source_note": "此句出自MC裕帝、MC韩语馨《美酒》；其余三句在陈奕迅歌曲中可查。"
+      }
     },
     "e7b6f322fdf562268d9f5c89319c9049e8afa05041f58e61520b40902c801905": {
       "question": "以下哪首不是陈奕迅的歌？",
@@ -5831,7 +5903,13 @@
             1339
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "亲亲",
+        "status": "unverified",
+        "source_url": "https://www.youtube.com/watch?v=zSFX7Tr0xIo",
+        "source_note": "相信音乐原版为梁静茹《亲亲》，另三项是陈奕迅作品。"
+      }
     },
     "6c68c03816dd436109189c50572e582b701bb4fe4cd5ce1c88a1ad9ba1f628a7": {
       "question": "由DUO团队的结他手卢凯彤及钢琴师孙伟明共同打造的《海里睡人》是在DUO巡回到哪个城市创作出来？",
@@ -6040,7 +6118,13 @@
             1341
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "起点车站",
+        "status": "unverified",
+        "source_url": "https://www.youtube.com/watch?v=EpYEt-6flh4",
+        "source_note": "陈奕迅的正式曲名为《起点・终站》，其余三项均为正式曲目。"
+      }
     },
     "c794ee2b0770216ffd9698169917dbfd58ebd021e627719d68effdb91978c0f8": {
       "question": "在《陈鲁豫·慢谈》中。鲁豫问陈奕迅演唱会完放松之后会不会有小失落，陈奕迅提到了其中一个主题会有，是哪个主题？",
@@ -6279,7 +6363,13 @@
             830
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "New Order",
+        "status": "unverified",
+        "source_url": "https://music.apple.com/us/song/542677436",
+        "source_note": "其本人《Last Order》的粤语对应版；另外三项有其他歌手原唱。"
+      }
     },
     "e1f66a17413fbaff1ea57439b02ab6377dd794ded68cf0fb17fb8b90bd82742e": {
       "question": "陈奕迅翻唱过以下哪首歌曲？",
@@ -6483,7 +6573,13 @@
             1408
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "杨千嬅 - 那一天还未到",
+        "status": "unverified",
+        "source_url": "https://ent.sina.com.cn/y/ygangtai/2015-12-21/doc-ifxmttme6009685.shtml",
+        "source_note": "首发报道列陈奕迅作曲和监制。"
+      }
     },
     "e6fe450a37d93c50798e848c1de5cc04c7c79941a29b344db8e7fce1eb2a1e10": {
       "question": "名为「Eason's Duo」的世界巡迴演唱会一共举办了多少场？",
@@ -6618,7 +6714,13 @@
             1348
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "蟋蟀",
+        "status": "unverified",
+        "source_url": "https://ent.sina.cn/2026-06-20/detail-iniczxru1932858.d.html?vt=4",
+        "source_note": "胡枫演出报道记录其以蟋字提示《Shall We Talk》。"
+      }
     },
     "937cb07188217427508a2efa07c1f7669c408ee5651e55b53e43597837a63a87": {
       "question": "陈奕迅小时候看选美比赛，最佩服哪个职位？",
@@ -6730,7 +6832,13 @@
             1350
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "7",
+        "status": "unverified",
+        "source_url": "https://umusic.com.tw/news_page.php?q=1693540887",
+        "source_note": "环球唱片发行介绍确认其幸运数字为7。"
+      }
     },
     "3e32efe2168a16b2fd2ca0c6df9d273f74f32790d1a03e1ae663b6d8d0b11454": {
       "question": "陈奕迅是第几个站在高雄巨蛋的香港歌手？",
@@ -6786,7 +6894,13 @@
             836
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "超人迪迦-《超人的主题曲》",
+        "status": "unverified",
+        "source_url": "https://oldkid.freevar.com/election/98/98.html",
+        "source_note": "1998年儿歌颁奖档案列《超人的主题曲》为金曲金奖。"
+      }
     },
     "cf91b12ef419762110f712bb1e05a6cca9b95f136225d7f017b51adc209927c1": {
       "question": "歌曲《天使的礼物》女和音是谁？",
@@ -6814,7 +6928,13 @@
             837
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "容祖儿",
+        "status": "unverified",
+        "source_url": "https://music.douban.com/subject/1428725/discussion/615943130/?author=1",
+        "source_note": "原唱片内页列容祖儿为该曲女声；冯颖琪与林晞参与的是另外一曲。"
+      }
     },
     "ae4541bd140936a06435c842a9b1276db6b4f6266ec744b3f3d3a243b7f06bed": {
       "question": "2026年4月26日，陈奕迅惊喜现身在谁的演唱会上?",
@@ -7181,7 +7301,13 @@
             1356
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "我不想一错再错",
+        "status": "unverified",
+        "source_url": "https://www.joox.com/hk/single/JPYkb%2BuKjljY0I%2BCym5b8A%3D%3D",
+        "source_note": "该同名曲署名农村健歌；其他三项都有陈奕迅发行记录。"
+      }
     },
     "e7e0fd4f5bf7a404a794bd51f1444e3a69e7d9d01332d54143cbe885638b0eb9": {
       "question": "陈奕迅的《K歌之王》中，“我唱得不够动人，你别____”横线填？",
@@ -7372,7 +7498,13 @@
             844
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "伤心证明书",
+        "status": "unverified",
+        "source_url": "https://www.joox.com/hk/single/ta6VMxFlFnw7by6UmlcIRQ%3D%3D",
+        "source_note": "完整歌词不含连续的“我爱你”；其余三首含有。"
+      }
     },
     "4713c7acc6742fe965ac936a4cffe690216a64ae68d508214d79e89c59ca84c7": {
       "question": "陈奕迅代言过哪个啤酒品牌并携手推出限量版铝瓶？",
@@ -7479,7 +7611,13 @@
             846
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "贝多芬与我",
+        "status": "unverified",
+        "source_url": "https://www.youtube.com/watch?v=8msayRhUMXA",
+        "source_note": "官方MV完整歌词无“宝贝”；《冤气》《远在咫尺》含有，《跳蚤市场》已被判错。"
+      }
     },
     "8dc9f941aa957aabaf72ee134c2a41ab75935a49746578d33d35a72ca41839f9": {
       "question": "由流行天王、歌剧天后、国际钢琴大师携手演绎的单曲《I Want…》中没有谁参与？",
@@ -7535,7 +7673,13 @@
             1362
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "一个灵魂的独白",
+        "status": "unverified",
+        "source_url": "https://www.mulanci.org/lyric/tl170469/",
+        "source_note": "全词没有“空白”；《给你》《谎言》《忘记歌词》均有。"
+      }
     },
     "95873b0341bbcf882b6213a4a0e6dec74a4a2967ee071957480864689db68a69": {
       "question": "以下哪首歌陈奕迅有参与作曲？",
@@ -7591,7 +7735,13 @@
             848
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "10X10我至爱唱片版",
+        "status": "unverified",
+        "source_url": "https://music-tw.line.me/track/1220048013",
+        "source_note": "该版本曲目标注“只是近黄昏”；早期第二版收录普通版。"
+      }
     },
     "69cbfd2199d9db80ee61b47298517297fb2ae543a9c5e4762ac2a3268a861663": {
       "question": "以下哪首歌陈奕迅有参与作曲？",
@@ -7800,7 +7950,13 @@
             850
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "Listen To Eason Chan",
+        "status": "unverified",
+        "source_url": "https://www.yesasia.com/global/listen-to-eason-chan-vinyl-lp-remix-cd-t-shirt-limited-edition/1010050072-0-0-0-en/info.html",
+        "source_note": "2008年新艺宝黑胶版早于另三张可查的黑胶版本。"
+      }
     },
     "f95aebb088b5f53f08df3c595aa91d11d92b1414d3ca766c6be35c4c57293b43": {
       "question": "以下哪首不是陈奕迅的歌？",
@@ -7828,7 +7984,13 @@
             850
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "新的心跳",
+        "status": "unverified",
+        "source_url": "https://sonymusic.com.tw/album/新的心跳-鄧紫棋-gem-88875139592/",
+        "source_note": "索尼音乐发行资料确认此项为邓紫棋作品，其他选项为陈奕迅作品。"
+      }
     },
     "2c47634a86290e4d0033e99a1dddbc8327e5dadf92ec3f97acf0f7cd0c57b22e": {
       "question": "以下哪首歌是陈奕迅作曲的？",
@@ -7940,7 +8102,13 @@
             1367
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "Special Thanks To...",
+        "status": "unverified",
+        "source_url": "https://music.apple.com/us/album/special-thanks-to-%E9%A6%99%E6%B8%AF%E7%89%88/542612232",
+        "source_note": "无编号的是专辑名；同名曲目有1、2、3编号。"
+      }
     },
     "7a4496fbb186e576c8967de79aba77853f2a4c8d600f7eef8ef1ab8ede4ce9db": {
       "question": "2026 Eason生日会的主题是什么？",
@@ -8103,7 +8271,13 @@
             854
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "我应该要把好的一些概念，要分享出去",
+        "status": "unverified",
+        "source_url": "https://www.sohu.com/a/929426291_121948378",
+        "source_note": "同一期访谈回顾引述他想借麦克风把好的概念分享出去。"
+      }
     },
     "0b2b494df6e9fd2a0c0f0e2df16548ccfbe0bc264a931c7376af5e58f3d8761f": {
       "question": "（陈奕迅采访回答）用一首歌形容2026年第一次到澳网的感受？",
@@ -8345,7 +8519,13 @@
             1373
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "12",
+        "status": "unverified",
+        "source_url": "https://www.youtube.com/watch?v=9KBBYv5neMk",
+        "source_note": "官方全场日出和日落分别五首、七首；不重复计重播。"
+      }
     },
     "9bfaade22461090af40b796121f8e95ad7a59ea1addc29ebc6da8c9e5a9bf118": {
       "question": "”让大家只差半步成诗。“是哪首歌的歌词？",
@@ -8480,7 +8660,13 @@
             869
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "我的快乐时代",
+        "status": "unverified",
+        "source_url": "https://music.apple.com/us/album/%E6%88%91%E7%9A%84%E5%BF%AB%E6%A8%82%E6%99%82%E4%BB%A3/1575742728",
+        "source_note": "发行资料为1998年；题库另一条同题记录判此项为对。"
+      }
     },
     "181ba73ac32839182902d625ca5c8df880ccb4375af5def642117bce31e15b8e": {
       "question": "以下一曲两词国粤语配对错误的是？(part3)",
@@ -8643,7 +8829,13 @@
             1379
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "陈奕迅、容祖儿 - 放过你",
+        "status": "unverified",
+        "source_url": "https://www.ptt.cc/bbs/Eason/M.1224267033.A.FB1.html",
+        "source_note": "曲目资料列陈奕迅作曲、陈奕迅与容祖儿主唱。"
+      }
     },
     "c3b63f244c6df904f9cedbb60c5e7d932e4b2861a19054fed4b2f874eb15e651": {
       "question": "以下哪句不是陈奕迅原唱歌曲的歌词？",
@@ -8671,7 +8863,13 @@
             864
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "不懂怎么表现温柔的我们",
+        "status": "unverified",
+        "source_url": "https://music-tw.line.me/track/1043053004",
+        "source_note": "出自林俊杰《江南》；其余三句在陈奕迅《一疋布》《不如不见》《一个旅人》中。"
+      }
     },
     "6ef9825f79de7a4844251355fd430f8b4bd71707a9529580bb0ca303032769f0": {
       "question": "以下哪句是《孤勇者》的歌词？",
@@ -8834,7 +9032,13 @@
             1381
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "U87",
+        "status": "unverified",
+        "source_url": "https://hkushop.com/products/8899278",
+        "source_note": "环球音乐官方商店明确列有《U87》黑胶版。"
+      }
     },
     "e6a88d1486c5ba1a3cca7cc21189141879cc45659f0346427a6fd87756d81337": {
       "question": "（陈奕迅采访回答）你最想和哪位网球运动员搭档打双打?",
@@ -8862,7 +9066,13 @@
             1381
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "张德培",
+        "status": "unverified",
+        "source_url": "https://www.mytvsuper.com/tc/scoopplus/entertainment/e-news/16693483157004/娛樂-Eason現踪墨爾本與周董睇澳網-盼與張德培同場學沉穩鎮定",
+        "source_note": "TVB转述澳网采访，直接确认双打搭档答案。"
+      }
     },
     "f839c85925c63e770387f5acc8f78f66ce4b30026b45d9d5fe172a7c5b3c0038": {
       "question": "陈奕迅没有参与演出以下哪部电影？",
@@ -8946,7 +9156,13 @@
             1382
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "男人不容易",
+        "status": "unverified",
+        "source_url": "https://music.yule.sohu.com/20151120/n427284672.shtml",
+        "source_note": "发行报道确认浩天演唱；其余三项是陈奕迅曲目。"
+      }
     },
     "6e311bb1de4a5752f39ebb3b5c2221c6925456fe68522a69dc4f8c4680be9fea": {
       "question": "以下哪首不是陈奕迅的歌？",
@@ -8974,7 +9190,13 @@
             871
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "飘",
+        "status": "unverified",
+        "source_url": "https://music.apple.com/us/song/1443347687",
+        "source_note": "此曲为王菲《飘》，不等于《飘飘飘飘》；另三项都是陈奕迅正式曲目。"
+      }
     },
     "18f61a2a579134c9877d8c1d124e61c4fd12b3ab2f4b026cf316803444caf144": {
       "question": "以下哪首不是陈奕迅的歌？",
@@ -9448,7 +9670,13 @@
             1389
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "斗战神",
+        "status": "unverified",
+        "source_url": "https://dzs.17173.com/news/04182014/155542221.shtml",
+        "source_note": "合作站报道许镜清旋律、林夕填词以及陈奕迅演唱。"
+      }
     },
     "5813d108aafd40b88c04cbd51a906d8f6429eab140a69d33af5b3286d72da8e8": {
       "question": "2023年3月25日，陈奕迅在香港铜锣湾为《尘大馆》开幕仪式亲手题与了哪几个大字？",
@@ -9731,7 +9959,13 @@
             880
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "佳亚",
+        "status": "unverified",
+        "source_url": "https://gank.fanpiece.com/purpleprinceultraman/%E6%AD%B7%E4%BB%A3%E8%B6%85%E4%BA%BA%E5%BB%A3%E6%9D%B1%E8%A9%B1%E4%B8%BB%E9%A1%8C%E6%9B%B2-c1326404.html",
+        "source_note": "主题曲资料将未采用的DEMO列进《超人佳亚》；正式版由陈冠希唱。"
+      }
     },
     "1c5f587c208c2e87edef6f2f9ba16cae58782249c9f49e2872574681614f8566": {
       "question": "陈奕迅2013年曾经因为Eason's Life红馆演唱会加场开心得手舞足蹈，并写了多张感谢字条：“唔好意思，我再加鸟！woo...hoo...”、“你地好嘢...我加！”、“衷心感谢大家，嘻嘻，我再加啦！”、“大家好，等我嚟自我介绍，我叫_________！又可以叫我Gar Gar, 要购票既朋友请打2345678。多谢”。",
@@ -9759,7 +9993,13 @@
             880
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "陈奕加",
+        "status": "unverified",
+        "source_url": "https://ent.sina.com.cn/y/2013-03-20/09383881095.shtml?from=wap",
+        "source_note": "2013年同期报道记有加场及“陈奕加”昵称。"
+      }
     },
     "629d50b4d9b4719a481d4eb3f776152a94de0635fbab0174d48504f517ab1fd1": {
       "question": "2019年被迫取消的香港巡回演唱会主题是什么？",
@@ -10134,7 +10374,13 @@
             889
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "Let's Fall In Love",
+        "status": "unverified",
+        "source_url": "https://music.apple.com/us/song/165062261",
+        "source_note": "该曲为莫文蔚录音，其他三个名称均对应陈奕迅发行曲目。"
+      }
     },
     "da09996bb4822be62a822eb3bc91395582561afce759aeb1814e01154bf62d83": {
       "question": "陈奕迅2018年为止没有参加过以下哪个节目(Part2)？",
@@ -10302,7 +10548,13 @@
             892
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "《巨星儿歌》-我的理想",
+        "status": "unverified",
+        "source_url": "https://chord4.com/article_s/72",
+        "source_note": "《The Do Show》回顾出道录制的《我的理想》；《游离份子》是首张个人专辑内最早录制的歌。"
+      }
     },
     "99dc5d10719bfb70eba03957819b9a35b852c116dddcbe793a54b9da1abd17aa": {
       "question": "2026 Eason《It's About Time》生日会内地场在哪座城市举办？",
@@ -10381,7 +10633,13 @@
             1408
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "11",
+        "status": "unverified",
+        "source_url": "https://www.tswh.com.cn/news/6542/",
+        "source_note": "联合主办方记有11首完整安可，另计即兴清唱半首《绵绵》。"
+      }
     },
     "80c4404d4ede831890e67e4391219af00a0d3b97b0b7e997ea2ddcd184c7f9b7": {
       "question": "在2003年度凭哪一张国语专辑夺得台湾金曲奖“最佳国语男演唱人”和“最佳专辑”两个大奖，成为了继张学友后首位夺得这个大奖的香港男歌手，亦是第一个同时夺得这两个奖项的香港歌手？",
@@ -10758,7 +11016,13 @@
             1419
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "寂寞夜晚",
+        "status": "unverified",
+        "source_url": "https://www.youtube.com/watch?v=yW1HGr_oq5w",
+        "source_note": "张国荣原唱；陈奕迅有DUO翻唱，题意按原唱理解。"
+      }
     },
     "4979b46a438fa8f28cc6733876a8196f9cbc1eb297f4865ef94a8e3f732d7c59": {
       "question": "以下哪首歌是陈奕迅的？",
@@ -10786,7 +11050,13 @@
             1419
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "月球上的人",
+        "status": "unverified",
+        "source_url": "https://www.youtube.com/watch?v=OhowuBdJpjg",
+        "source_note": "环球唱片发行的陈奕迅《認了吧》正式录音。"
+      }
     },
     "f60c975e38dbdeef5219cc829dbb61828cecd78f85bee69d755cc9cb47147b04": {
       "question": "以下哪首歌不是陈奕迅的？",
@@ -10814,7 +11084,13 @@
             909
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "梦",
+        "status": "unverified",
+        "source_url": "https://music.apple.com/us/song/1443368751",
+        "source_note": "三首正式发行作品《烂》《闪》《蚊》均可核实；余项《梦》不同于《梦的可能》。"
+      }
     },
     "d31c14e507182180794793a84fa9bb4437358f4145ca46d7c3b909d1dbce8c13": {
       "question": "《落花流水》最后一句“但是经历过最温柔____”。",
@@ -10893,7 +11169,13 @@
             1419
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "人人爱",
+        "status": "unverified",
+        "source_url": "https://www.kugou.com/song-36/zgbbe.html",
+        "source_note": "发行歌词页将陈奕迅与C.Y. Kong并列作曲。"
+      }
     },
     "97338fe84bbf38e815f18425b6f0d3335a8ddb9303c2d1440586f64c5b55974b": {
       "question": "以下哪首歌是陈奕迅作曲的？",
@@ -11195,7 +11477,13 @@
             1427
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "我们爱过就好",
+        "status": "unverified",
+        "source_url": "https://www.youtube.com/watch?v=tREk_fDBpXg",
+        "source_note": "腾讯音乐官方歌词视频列薛之谦与黄龄主唱。"
+      }
     },
     "65548b2abaf56920715715a940dbb6feaa740d88f805d24f4fbbff16f6800d22": {
       "question": "以下哪首歌不是陈奕迅翻唱的？",
@@ -11544,7 +11832,13 @@
             1435
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "虎",
+        "status": "unverified",
+        "source_url": "https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/1974.pdf",
+        "source_note": "1974年7月27日出生；香港天文台年历列为甲寅虎年。"
+      }
     },
     "28aadb3126e821e510244d147ae10f0c5d232b33038441c770ca91c82ce5961a": {
       "question": "以下哪首不是陈奕迅的歌？",
@@ -11572,7 +11866,13 @@
             928
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "到底要我怎么做",
+        "status": "unverified",
+        "source_url": "https://www.youtube.com/watch?v=IfOqZ_Otfdg",
+        "source_note": "《这样的一个麻烦》《我也不会那么做》《今天只做一件事》都有陈奕迅发行记录，排除后余此项。"
+      }
     },
     "ef04bf751ee8fc68549e8fcd019a7665c5969acddc13f44c756a0bb60a58b184": {
       "question": "在《陈鲁豫·慢谈》中，陈奕迅说每首歌都有它的命，提到什么歌一开始不红，近十年大家才发现它的好？",
@@ -11684,7 +11984,13 @@
             931
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "异梦",
+        "status": "unverified",
+        "source_url": "https://news.66wz.com/system/2015/08/12/104539408.shtml",
+        "source_note": "陈奕迅访谈解释其与自己的《无条件》同曲异词，不是翻唱其他歌手。"
+      }
     },
     "2f2ce9eec57c71ee7ac4fee833d0800cb3c83b9c753e2a5856b5842da87a4844": {
       "question": "“寂寞”两个字在以下陈奕迅哪首歌的歌词中出现的次数最少？",
@@ -11852,7 +12158,13 @@
             1446
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "薰衣草",
+        "status": "unverified",
+        "source_url": "https://tv.apple.com/hk/movie/%E8%96%B0%E8%A1%A3%E8%8D%89/umc.cmc.2qjw26qgg16f7pfiotg65bfoo",
+        "source_note": "阵容有陈奕迅而无谢霆锋；其余三项均有两人，包含谢霆锋在《大佬爱美丽》客串。"
+      }
     },
     "9b8a49477221cb8b29ca8f1b7a05027b60bb46f575ce54de7a0e6ad1a5804913": {
       "question": "以下哪句不是陈奕迅原唱歌曲的歌词？",
@@ -11908,7 +12220,13 @@
             940
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "因为爱情",
+        "status": "unverified",
+        "source_url": "https://music-tw.line.me/track/1018420009",
+        "source_note": "各曲歌词正文计数10次、6次、6次、2次（交换爱情含和声）；不计标题。"
+      }
     },
     "4ccfe4889cb18ddc08578f6654d11f0a4956af7b270af4f16c9d76e85a545b08": {
       "question": "”曾迷途才怕追不上满街赶路人。“是哪首歌的歌词？",
@@ -12054,7 +12372,13 @@
             943
           ]
         }
-      ]
+      ],
+      "answer_hint": {
+        "answer": "淘汰",
+        "status": "unverified",
+        "source_url": "https://music-tw.line.me/track/1011859003",
+        "source_note": "《認了吧》原专辑歌词页直接出现题干所问的词组。"
+      }
     }
   }
 }
