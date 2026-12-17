@@ -10,20 +10,35 @@ export function prepareQuestions(bank) {
   const identity = text => String(text).trim().replace(/\s+/gu, ' ');
   return Object.entries(bank.questions).flatMap(([id, entry]) => {
     const confirmed = (entry.attempts ?? []).filter(a => typeof a.correct === 'boolean');
-    if (!confirmed.length) return [];
+    if (!confirmed.length && !entry.hint_options) return [];
     const states = new Map();
     for (const attempt of confirmed) states.set(identity(attempt.answer), attempt.correct);
     const latestOptions = [...confirmed].reverse().find(a => a.options && typeof a.options === 'object')?.options;
-    const options = Object.entries(latestOptions ?? {}).sort(([a], [b]) => a.localeCompare(b)).map(([label, text]) => ({
+    const options = Object.entries(latestOptions ?? entry.hint_options ?? {}).sort(([a], [b]) => a.localeCompare(b)).map(([label, text]) => ({
       label, text, correct: states.get(identity(text)) ?? null,
     }));
     // 兼容只有答案文本、没有完整选项的有效题库条目。
     if (!options.length) for (const [text, correct] of states) options.push({ label: '', text, correct });
     const correctOptions = options.filter(option => option.correct === true);
     const wrongOptions = options.filter(option => option.correct === false);
-    return [{ id, question: entry.question, options, correctOptions, wrongOptions,
+    const hint = entry.answer_hint;
+    let answerHint = null;
+    // 资料答案仅做展示，不能覆盖论坛已判对或判错的选项。
+    if (!correctOptions.length && hint?.status === 'unverified' && typeof hint.answer === 'string') {
+      const option = options.find(o => o.correct === null && identity(o.text) === identity(hint.answer));
+      if (option && typeof hint.source_url === 'string') {
+        try {
+          const url = new URL(hint.source_url);
+          if (url.protocol === 'https:' && !url.username && !url.password) {
+            answerHint = { option, sourceUrl: url.href };
+          }
+        } catch { /* 不显示无有效出处的线索。 */ }
+      }
+    }
+    if (!confirmed.length && !answerHint) return [];
+    return [{ id, question: entry.question, options, correctOptions, wrongOptions, answerHint,
       searchable: normalize(entry.question), answers: options.map(o => normalize(o.text)),
-      updatedAt: confirmed.at(-1).submitted_at }];
+      updatedAt: confirmed.at(-1)?.submitted_at }];
   });
 }
 
