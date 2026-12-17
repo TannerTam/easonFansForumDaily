@@ -1,4 +1,4 @@
-"""持久化答题记录；只复用网站确认过的答案。"""
+"""持久化答题记录；区分网站判分和有出处的答案线索。"""
 
 import hashlib
 import json
@@ -43,6 +43,20 @@ class QuestionBank:
         )
         remaining = [(label, text) for label, text in options if known.get(normalize(text)) is not False]
         return correct_label, remaining
+
+    def lookup_hint(self, question, options, remaining):
+        """Find a sourced, not-yet-graded answer among eligible choices."""
+        entry = self.data["questions"].get(question_key(question, options), {})
+        hint = entry.get("answer_hint")
+        if not isinstance(hint, dict) or hint.get("status") != "unverified":
+            return None
+        answer = hint.get("answer")
+        source_url = hint.get("source_url")
+        if not isinstance(answer, str) or not answer.strip():
+            return None
+        if not isinstance(source_url, str) or not source_url.startswith("https://"):
+            return None
+        return next((label for label, text in remaining if normalize(text) == normalize(answer)), None)
 
     def record(self, question, options, label, source, before):
         key = question_key(question, options)
