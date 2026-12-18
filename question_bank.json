@@ -3202,6 +3202,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "61a9cc97bb5d4091ac2a5046ac647e84",
+          "submitted_at": "2026-12-18T03:48:14.550273+00:00",
+          "options": {
+            "a3": "包升职晋升机会",
+            "a1": "双休",
+            "a4": "月薪过万",
+            "a2": "包解决单身"
+          },
+          "label": "a3",
+          "answer": "包升职晋升机会",
+          "source": "answer_hint",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2583,
+            1457
+          ],
+          "after": [
+            2584,
+            1458
+          ]
         }
       ],
       "answer_hint": {
@@ -3468,6 +3491,29 @@
           "after": [
             2488,
             1381
+          ]
+        },
+        {
+          "id": "44bca41d05fc48c58c37c2759bd01d5d",
+          "submitted_at": "2026-12-18T03:48:51.427917+00:00",
+          "options": {
+            "a2": "尘大师——10金币",
+            "a4": "吹神——12金币",
+            "a1": "陈奕迅所长——100金币",
+            "a3": "陈英俊——20金币"
+          },
+          "label": "a3",
+          "answer": "陈英俊——20金币",
+          "source": "answer_hint",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1268,
+            946
+          ],
+          "after": [
+            1269,
+            947
           ]
         }
       ],
@@ -6221,6 +6267,28 @@
           "after": [
             1216,
             903
+          ]
+        },
+        {
+          "id": "f32d482d66ce44169ee6c6d298d2a90b",
+          "submitted_at": "2026-12-18T03:48:49.267866+00:00",
+          "options": {
+            "a3": "K歌之王/防不胜防/粤语残片/陀飞轮/是但求其爱/失忆蝴蝶/打回原形/单车/黄金时代/时代曲/浮夸/绵绵（清唱）",
+            "a2": "K歌之王/防不胜防/粤语残片/沙龙/你的背包/黑暗中漫舞/人来人往/之外/浮夸/黄金时代/时代曲/绵绵（清唱）",
+            "a1": "K歌之王/防不胜防/粤语残片/沙龙/富士山下/人来人往/之外/浮夸/热带雨林/黄金时代/时代曲/绵绵（清唱）"
+          },
+          "label": "a2",
+          "answer": "K歌之王/防不胜防/粤语残片/沙龙/你的背包/黑暗中漫舞/人来人往/之外/浮夸/黄金时代/时代曲/绵绵（清唱）",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1267,
+            945
+          ],
+          "after": [
+            1268,
+            946
           ]
         }
       ]
@@ -12391,6 +12459,90 @@
         "source_url": "https://music-tw.line.me/track/1011859003",
         "source_note": "《認了吧》原专辑歌词页直接出现题干所问的词组。"
       }
+    },
+    "fdbd6249e1cb17a9bb8b5b2f0994f16dba4601e04bed6a88dab3b97bf75504c7": {
+      "question": "以下哪首是陈奕迅为女儿唱的国语歌曲？",
+      "attempts": [
+        {
+          "id": "1d5dfac319db4484a73a0f81859525c8",
+          "submitted_at": "2026-12-18T03:48:03.023527+00:00",
+          "options": {
+            "a4": "《大个女》",
+            "a2": "《大得太快》",
+            "a1": "《Baby Song》",
+            "a3": "《快高长大》"
+          },
+          "label": "a1",
+          "answer": "《Baby Song》",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2581,
+            1455
+          ],
+          "after": [
+            2582,
+            1456
+          ]
+        }
+      ]
+    },
+    "4b460313fbb10d3678448d70b29bf6920d676b45813a1dc7ab984285ffd32296": {
+      "question": "”怀着乐观总有转机。“是哪首歌的歌词？",
+      "attempts": [
+        {
+          "id": "31f605b7057044c19173e7ef46023d5b",
+          "submitted_at": "2026-12-18T03:48:12.763836+00:00",
+          "options": {
+            "a2": "昨日",
+            "a1": "今日",
+            "a3": "转机",
+            "a4": "每一个明天"
+          },
+          "label": "a1",
+          "answer": "今日",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2582,
+            1456
+          ],
+          "after": [
+            2583,
+            1457
+          ]
+        }
+      ]
+    },
+    "9f0aef0bd1af0437d31ea877f9aa463d03acc4270b5d0e56a821f5803b13b69c": {
+      "question": "神经研究所论坛的微信服务号是什么？",
+      "attempts": [
+        {
+          "id": "8fd2ab6c764c47baa0740aabe5f0c1bb",
+          "submitted_at": "2026-12-18T03:48:59.050339+00:00",
+          "options": {
+            "a3": "iameasonchan",
+            "a4": "等我去微信搜索一下看看",
+            "a2": "easonchanfanclub",
+            "a1": "easonfansforum"
+          },
+          "label": "a3",
+          "answer": "iameasonchan",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            1269,
+            947
+          ],
+          "after": [
+            1270,
+            947
+          ]
+        }
+      ]
     }
   }
 }
