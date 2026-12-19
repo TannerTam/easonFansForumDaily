@@ -1029,6 +1029,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "b69c9c79d35340be89ee5cddaf3c7610",
+          "submitted_at": "2026-12-19T04:00:29.037577+00:00",
+          "options": {
+            "a3": "烟味",
+            "a4": "习惯说",
+            "a1": "今天只做一件事",
+            "a2": "人车志"
+          },
+          "label": "a4",
+          "answer": "习惯说",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2585,
+            1459
+          ],
+          "after": [
+            2586,
+            1460
+          ]
         }
       ]
     },
@@ -3275,6 +3298,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "7207eabd4aec4d07adcf022181f9d196",
+          "submitted_at": "2026-12-19T04:01:17.751731+00:00",
+          "options": {
+            "a2": "电台DJ",
+            "a1": "快递小哥",
+            "a4": "外卖小哥",
+            "a3": "电话接线生"
+          },
+          "label": "a3",
+          "answer": "电话接线生",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1272,
+            949
+          ],
+          "after": [
+            1273,
+            950
+          ]
         }
       ]
     },
@@ -7836,6 +7882,29 @@
             1147,
             849
           ]
+        },
+        {
+          "id": "c00ec3f914f5482585a316feca5dcbb3",
+          "submitted_at": "2026-12-19T04:00:30.762804+00:00",
+          "options": {
+            "a1": "罗嘉良 - 真说话",
+            "a4": "李克勤 - 原谅我不懂说话",
+            "a2": "刘若英 - 说话",
+            "a3": "杜德伟 - 真心的说话"
+          },
+          "label": "a1",
+          "answer": "罗嘉良 - 真说话",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2586,
+            1460
+          ],
+          "after": [
+            2587,
+            1461
+          ]
         }
       ]
     },
@@ -9608,6 +9677,29 @@
           "after": [
             1210,
             897
+          ]
+        },
+        {
+          "id": "9aad8cf8f693483e9cb47d5adfcd68be",
+          "submitted_at": "2026-12-19T04:01:16.131215+00:00",
+          "options": {
+            "a3": "DUO",
+            "a2": "Eason‘s life",
+            "a1": "Get a life",
+            "a4": "Another Eason‘s life"
+          },
+          "label": "a3",
+          "answer": "DUO",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1271,
+            948
+          ],
+          "after": [
+            1272,
+            949
           ]
         }
       ]
@@ -12540,6 +12632,62 @@
           "after": [
             1270,
             947
+          ]
+        }
+      ]
+    },
+    "fcafa47a56b5fcd92c4483c63dc5ebc9fb0111b82e8b713f7066b01fe0a33288": {
+      "question": "《The Easy Ride》专辑里所有歌曲都是由谁作词的？",
+      "attempts": [
+        {
+          "id": "7bca86ecf8eb4e43a5950e1b048ba92d",
+          "submitted_at": "2026-12-19T04:00:27.350810+00:00",
+          "options": {
+            "a3": "林振强",
+            "a1": "黄伟文",
+            "a4": "潘源良",
+            "a2": "林夕"
+          },
+          "label": "a1",
+          "answer": "黄伟文",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2584,
+            1458
+          ],
+          "after": [
+            2585,
+            1459
+          ]
+        }
+      ]
+    },
+    "ee579e78efb10d8268ec0ab3600f8ad6f19063dde27951e5b445edcdd26f8b76": {
+      "question": "跟陈奕迅搭档合作电影《豪情》的男主角是哪位艺人？",
+      "attempts": [
+        {
+          "id": "02ec34a43c0d44edb7c28d79b2d619b8",
+          "submitted_at": "2026-12-19T04:01:14.432497+00:00",
+          "options": {
+            "a3": "古天乐",
+            "a4": "张家辉",
+            "a1": "谢霆锋",
+            "a2": "梁家辉"
+          },
+          "label": "a3",
+          "answer": "古天乐",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1270,
+            947
+          ],
+          "after": [
+            1271,
+            948
           ]
         }
       ]
