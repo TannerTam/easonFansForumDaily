@@ -3321,6 +3321,29 @@
             1273,
             950
           ]
+        },
+        {
+          "id": "a99593df9a294ae4aa799f889c45f306",
+          "submitted_at": "2026-12-20T04:03:09.909183+00:00",
+          "options": {
+            "a3": "电话接线生",
+            "a1": "快递小哥",
+            "a2": "电台DJ",
+            "a4": "外卖小哥"
+          },
+          "label": "a3",
+          "answer": "电话接线生",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1274,
+            951
+          ],
+          "after": [
+            1275,
+            952
+          ]
         }
       ]
     },
@@ -10865,6 +10888,29 @@
           "after": [
             2528,
             1411
+          ]
+        },
+        {
+          "id": "236ee25f11d1432281e51245a4876504",
+          "submitted_at": "2026-12-20T04:02:48.068680+00:00",
+          "options": {
+            "a4": "14号",
+            "a1": "5号",
+            "a3": "13号",
+            "a2": "6号"
+          },
+          "label": "a1",
+          "answer": "5号",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1273,
+            950
+          ],
+          "after": [
+            1274,
+            951
           ]
         }
       ]
