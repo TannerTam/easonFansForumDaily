@@ -751,6 +751,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "39b77b4b039649b0b6045b08e82196c3",
+          "submitted_at": "2026-12-21T04:05:24.716358+00:00",
+          "options": {
+            "a1": "刘伟强",
+            "a3": "麦浚龙",
+            "a4": "郭子健",
+            "a2": "冯德伦"
+          },
+          "label": "a2",
+          "answer": "冯德伦",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1276,
+            953
+          ],
+          "after": [
+            1277,
+            954
+          ]
         }
       ]
     },
@@ -1281,6 +1304,29 @@
           "after": [
             1251,
             933
+          ]
+        },
+        {
+          "id": "442ee55a56374f0680fb5173f83481f8",
+          "submitted_at": "2026-12-21T04:02:01.329344+00:00",
+          "options": {
+            "a4": "你为什么哭了呢",
+            "a1": "我怎么可以哭",
+            "a2": "可以了",
+            "a3": "想哭"
+          },
+          "label": "a3",
+          "answer": "想哭",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2588,
+            1462
+          ],
+          "after": [
+            2589,
+            1463
           ]
         }
       ]
@@ -3583,6 +3629,29 @@
           "after": [
             1269,
             947
+          ]
+        },
+        {
+          "id": "01cb4db92f9c4342903317c81385e6e8",
+          "submitted_at": "2026-12-21T04:01:29.243912+00:00",
+          "options": {
+            "a4": "吹神——12金币",
+            "a1": "陈奕迅所长——100金币",
+            "a2": "尘大师——10金币",
+            "a3": "陈英俊——20金币"
+          },
+          "label": "a3",
+          "answer": "陈英俊——20金币",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2587,
+            1461
+          ],
+          "after": [
+            2588,
+            1462
           ]
         }
       ],
@@ -8493,6 +8562,29 @@
             1220,
             906
           ]
+        },
+        {
+          "id": "cfd248f7190e400889e19d77b3b1c49c",
+          "submitted_at": "2026-12-21T04:04:58.597336+00:00",
+          "options": {
+            "a1": "《圣诞结》：我住的城市从不下雪，记忆却堆满冷的感觉",
+            "a3": "《好久不见》：我来到你的城市，走过你来时的路",
+            "a4": "《天使的礼物》：在夜空翱翔一趟，陪你看城市亮光",
+            "a2": "《十面埋伏》：轨迹改变角度交错，寂寞城市又再探戈"
+          },
+          "label": "a3",
+          "answer": "《好久不见》：我来到你的城市，走过你来时的路",
+          "source": "answer_hint",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1275,
+            952
+          ],
+          "after": [
+            1276,
+            953
+          ]
         }
       ],
       "answer_hint": {
@@ -12734,6 +12826,62 @@
           "after": [
             1271,
             948
+          ]
+        }
+      ]
+    },
+    "9db553206f0f03f620cde09ed0e96ba4b9168d4655e8ddf9600293b6a140f386": {
+      "question": "以下跟四大天王合作过的电影错误的是？",
+      "attempts": [
+        {
+          "id": "cd21e621d98b457f969b7bdc5fcaf9f2",
+          "submitted_at": "2026-12-21T04:02:47.831471+00:00",
+          "options": {
+            "a4": "陈奕迅、张学友—《东成西就2011》",
+            "a2": "陈奕迅、郭富城—《冲锋陷阵》",
+            "a1": "陈奕迅、黎明—《玻璃之城》",
+            "a3": "陈奕迅、刘德华—《兄弟之生死同盟》"
+          },
+          "label": "a4",
+          "answer": "陈奕迅、张学友—《东成西就2011》",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2589,
+            1463
+          ],
+          "after": [
+            2590,
+            1464
+          ]
+        }
+      ]
+    },
+    "e41cff3b485e2a44121afb8ef0d751c883d1eb2e46151cc086dfe0d93146df07": {
+      "question": "以下哪首不是陈奕迅的歌？",
+      "attempts": [
+        {
+          "id": "bffe9dcd87aa40c19caa8de864ece30b",
+          "submitted_at": "2026-12-21T04:06:09.225935+00:00",
+          "options": {
+            "a4": "阿猫阿狗",
+            "a3": "阿怪",
+            "a2": "阿牛",
+            "a1": "阿酒"
+          },
+          "label": "a4",
+          "answer": "阿猫阿狗",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            1277,
+            954
+          ],
+          "after": [
+            1278,
+            954
           ]
         }
       ]
