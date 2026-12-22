@@ -1503,6 +1503,29 @@
             2530,
             1413
           ]
+        },
+        {
+          "id": "23e9d6964d194c949261cb7a80101abd",
+          "submitted_at": "2026-12-22T04:04:31.557251+00:00",
+          "options": {
+            "a2": "今天只做一件事",
+            "a3": "不如承诺来的简单",
+            "a1": "那些让你死去活来的女孩",
+            "a4": "那一夜有没有说"
+          },
+          "label": "a4",
+          "answer": "那一夜有没有说",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1279,
+            955
+          ],
+          "after": [
+            1280,
+            956
+          ]
         }
       ]
     },
@@ -3545,6 +3568,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "536f2bdeefc845f88e3b03bf33432a80",
+          "submitted_at": "2026-12-22T04:01:11.174159+00:00",
+          "options": {
+            "a2": "四季圈",
+            "a3": "换季",
+            "a4": "季节",
+            "a1": "四季"
+          },
+          "label": "a4",
+          "answer": "季节",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2590,
+            1464
+          ],
+          "after": [
+            2591,
+            1465
+          ]
         }
       ]
     },
@@ -8923,6 +8969,29 @@
             1175,
             869
           ]
+        },
+        {
+          "id": "9318d503daea4bf681ac499b165d76e7",
+          "submitted_at": "2026-12-22T04:04:43.419758+00:00",
+          "options": {
+            "a1": "What's Going On...?",
+            "a4": "我的快乐时代",
+            "a2": "Life Continues",
+            "a3": "我的最好时代"
+          },
+          "label": "a4",
+          "answer": "我的快乐时代",
+          "source": "answer_hint",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1280,
+            956
+          ],
+          "after": [
+            1281,
+            957
+          ]
         }
       ],
       "answer_hint": {
@@ -12882,6 +12951,90 @@
           "after": [
             1278,
             954
+          ]
+        }
+      ]
+    },
+    "4d7dc68f3b81ce4bfa012fb2b26d6a5adc4caa65aaaf00c1c4b8ae47340d7f4a": {
+      "question": "《当柴湾爱上荃湾》是EASON那首歌的DEMO？",
+      "attempts": [
+        {
+          "id": "bd422ab23bbb481a8ad9ab90510665cd",
+          "submitted_at": "2026-12-22T04:01:43.564545+00:00",
+          "options": {
+            "a2": "飘飘飘飘",
+            "a4": "爱上你是我眼晴的错",
+            "a3": "1个2个3个4个",
+            "a1": "贝多芬与我"
+          },
+          "label": "a1",
+          "answer": "贝多芬与我",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2591,
+            1465
+          ],
+          "after": [
+            2592,
+            1466
+          ]
+        }
+      ]
+    },
+    "46434ccbe8fd7378c7e02d2547500126670bede7acaa203fad56fd858dc03a84": {
+      "question": "Eason10年DUO演唱会，翻唱《禁色》的原唱是？",
+      "attempts": [
+        {
+          "id": "f6bb63741e8447f49011ba2603e3b12e",
+          "submitted_at": "2026-12-22T04:02:05.788137+00:00",
+          "options": {
+            "a1": "达明一派",
+            "a2": "张国荣",
+            "a4": "梅艳芳",
+            "a3": "陈百强"
+          },
+          "label": "a1",
+          "answer": "达明一派",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2592,
+            1466
+          ],
+          "after": [
+            2593,
+            1467
+          ]
+        }
+      ]
+    },
+    "e1057b49dfa3a5d525e5f088b0cf0e36e64986bba006d2551ac225fb7e0a3012": {
+      "question": "以下哪张专辑不是2001年发行的？",
+      "attempts": [
+        {
+          "id": "02726e0e98ba411688e4213e7cd05c1e",
+          "submitted_at": "2026-12-22T04:04:16.059360+00:00",
+          "options": {
+            "a4": "Live for Today",
+            "a2": "反正是我",
+            "a1": "Shall We Dance? Shall We Talk!",
+            "a3": "The Easy Ride"
+          },
+          "label": "a4",
+          "answer": "Live for Today",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1278,
+            954
+          ],
+          "after": [
+            1279,
+            955
           ]
         }
       ]
