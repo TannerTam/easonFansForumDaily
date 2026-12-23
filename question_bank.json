@@ -991,6 +991,29 @@
             2472,
             1370
           ]
+        },
+        {
+          "id": "52828f1a014642a2b2e466b1e2340a6a",
+          "submitted_at": "2026-12-23T04:01:33.824106+00:00",
+          "options": {
+            "a1": "改造人",
+            "a4": "爱后余生",
+            "a2": "非走不可",
+            "a3": "末世纪的呼声"
+          },
+          "label": "a4",
+          "answer": "爱后余生",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2595,
+            1468
+          ],
+          "after": [
+            2596,
+            1469
+          ]
         }
       ]
     },
@@ -10650,6 +10673,29 @@
             2532,
             1415
           ]
+        },
+        {
+          "id": "2554d8ea7f8f4bbd93464aa65c3aedd4",
+          "submitted_at": "2026-12-23T04:03:03.642405+00:00",
+          "options": {
+            "a2": "《Newsweek》",
+            "a3": "《U.S.News&WorldReport》",
+            "a4": "《The New York Times》",
+            "a1": "《TIME》"
+          },
+          "label": "a1",
+          "answer": "《TIME》",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1282,
+            958
+          ],
+          "after": [
+            1283,
+            959
+          ]
         }
       ]
     },
@@ -13035,6 +13081,118 @@
           "after": [
             1279,
             955
+          ]
+        }
+      ]
+    },
+    "d556381cebacd9467a8d6c331b557e0e11444c9078d9e1adfc552f54022411d7": {
+      "question": "以下哪首不是陈奕迅的歌？",
+      "attempts": [
+        {
+          "id": "a2de91ebfd6546369b2d2189d255ab64",
+          "submitted_at": "2026-12-23T04:00:53.412712+00:00",
+          "options": {
+            "a4": "七星连珠",
+            "a2": "五星级迫爆",
+            "a3": "六月飞霜",
+            "a1": "四季"
+          },
+          "label": "a4",
+          "answer": "七星连珠",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2593,
+            1467
+          ],
+          "after": [
+            2594,
+            1468
+          ]
+        }
+      ]
+    },
+    "23bc79d6d5c8eff3ed76e5d3b344af8232b7d9a14ecc870cc78830311f9f4a7d": {
+      "question": "以下哪首歌的歌词中含有”幸福摩天轮“",
+      "attempts": [
+        {
+          "id": "a4a69ca6de074e0eb068726a8844e912",
+          "submitted_at": "2026-12-23T04:01:29.576095+00:00",
+          "options": {
+            "a2": "Shall we talk",
+            "a1": "K歌之王",
+            "a3": "飘飘飘飘",
+            "a4": "时光倒流二十年"
+          },
+          "label": "a2",
+          "answer": "Shall we talk",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            2594,
+            1468
+          ],
+          "after": [
+            2595,
+            1468
+          ]
+        }
+      ]
+    },
+    "b9c32c21e9bdccadb7b8d1038ddfd85c0f897713f297cda0cc19e8b245d8b3ab": {
+      "question": "以下哪部电影不是陈奕迅和莫文蔚都有份参演的？",
+      "attempts": [
+        {
+          "id": "f4b77ac184c34be1b93b7ad8c16ffe63",
+          "submitted_at": "2026-12-23T04:03:01.218874+00:00",
+          "options": {
+            "a1": "秘岸",
+            "a2": "东成西就2011",
+            "a4": "金钱帝国",
+            "a3": "大佬爱美丽"
+          },
+          "label": "a4",
+          "answer": "金钱帝国",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1281,
+            957
+          ],
+          "after": [
+            1282,
+            958
+          ]
+        }
+      ]
+    },
+    "d60246ceca107c3da90c3b0f774e862f929afbd4f51af25ebace9c4a2b9b0e63": {
+      "question": "神经研究所论坛每日答题遇到没回答过且又不懂的题目的时候，为了避免连对中断，以下哪种做法是错误的？",
+      "attempts": [
+        {
+          "id": "6315ac482c63480cb612bf311787ccbf",
+          "submitted_at": "2026-12-23T04:03:48.865425+00:00",
+          "options": {
+            "a1": "如果觉得连对比金钱更重要，那今天可以选择不答题，等第二天更新题目再回答",
+            "a4": "【考神附体】三长一短选最短，三短一长选最长，两长两短就选B，参差不齐C无敌。【学霸秘诀】",
+            "a3": "直接求教论坛答题大神或者复制题目到群里问有回答过的人（也要谨慎抉择，不能尽信他人）",
+            "a2": "通过百度谷歌搜狗360等搜索引擎或各种音乐网站、论坛音乐中心查出正确答案为止（尽量多查几个网站，网上也有很多错误）"
+          },
+          "label": "a4",
+          "answer": "【考神附体】三长一短选最短，三短一长选最长，两长两短就选B，参差不齐C无敌。【学霸秘诀】",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1283,
+            959
+          ],
+          "after": [
+            1284,
+            960
           ]
         }
       ]
