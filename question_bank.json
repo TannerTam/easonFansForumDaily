@@ -4086,6 +4086,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "431abadde20f427099e6a91fff951d8f",
+          "submitted_at": "2026-12-24T04:00:28.657744+00:00",
+          "options": {
+            "a4": "八无禁忌",
+            "a2": "如果我是陈奕迅",
+            "a1": "演唱会",
+            "a3": "男人KTV"
+          },
+          "label": "a4",
+          "answer": "八无禁忌",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2598,
+            1471
+          ],
+          "after": [
+            2599,
+            1472
+          ]
         }
       ]
     },
@@ -5717,6 +5740,29 @@
           "after": [
             2483,
             1378
+          ]
+        },
+        {
+          "id": "422a4f34b36145e488cf0f97fbc2eb3c",
+          "submitted_at": "2026-12-24T04:00:15.484352+00:00",
+          "options": {
+            "a2": "尘大师",
+            "a1": "大女人",
+            "a3": "大得太快",
+            "a4": "大个女"
+          },
+          "label": "a1",
+          "answer": "大女人",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2596,
+            1469
+          ],
+          "after": [
+            2597,
+            1470
           ]
         }
       ]
@@ -11762,6 +11808,29 @@
             1229,
             914
           ]
+        },
+        {
+          "id": "66f1a8b9cc7d4b7fa9666cf7105791f3",
+          "submitted_at": "2026-12-24T04:01:14.630427+00:00",
+          "options": {
+            "a2": "五月天《顽固》",
+            "a3": "殷正洋《无尽的港口》",
+            "a1": "周杰伦 《安静》",
+            "a4": "林俊杰《不为谁而作的歌》"
+          },
+          "label": "a4",
+          "answer": "林俊杰《不为谁而作的歌》",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1286,
+            962
+          ],
+          "after": [
+            1287,
+            963
+          ]
         }
       ]
     },
@@ -13193,6 +13262,90 @@
           "after": [
             1284,
             960
+          ]
+        }
+      ]
+    },
+    "f1a50cae7fa4ec5d72d9b68903c53c395334417110bce7a5a05a9bc9d607c248": {
+      "question": "以下哪首不是已故音乐人“大飞”陈匡荣作曲陈奕迅原唱的歌曲？",
+      "attempts": [
+        {
+          "id": "5246a3527f0f478d807acd4e6b292bbd",
+          "submitted_at": "2026-12-24T04:00:27.001926+00:00",
+          "options": {
+            "a2": "《还有什么可以送给你》",
+            "a4": "《如果这都不算爱》",
+            "a3": "《狂热革命》",
+            "a1": "《爱是一本书》"
+          },
+          "label": "a4",
+          "answer": "《如果这都不算爱》",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2597,
+            1470
+          ],
+          "after": [
+            2598,
+            1471
+          ]
+        }
+      ]
+    },
+    "2b462f90338bc66ff40c96c639b7487896c52b614a9860aa2c09eb2057d92244": {
+      "question": "在《陈鲁豫·慢谈》中，陈奕迅说演唱歌手一般情绪都怎么样？",
+      "attempts": [
+        {
+          "id": "42fc32f1dfa04abf8f4839bd7b715d0c",
+          "submitted_at": "2026-12-24T04:01:06.125896+00:00",
+          "options": {
+            "a2": "都是很自卑的人",
+            "a4": "私底下都是比较开心的人",
+            "a3": "都是比较有情绪的人",
+            "a1": "都是很脆弱很敏感的"
+          },
+          "label": "a1",
+          "answer": "都是很脆弱很敏感的",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1284,
+            960
+          ],
+          "after": [
+            1285,
+            961
+          ]
+        }
+      ]
+    },
+    "1d2ade6d4891c59bf8440dbcb61fac7c2fdf88443d42076ac4d36624d3bf8bb2": {
+      "question": "”这个世界最坏罪名，叫太易动情，但我喜欢这罪名。“是哪首歌的歌词？",
+      "attempts": [
+        {
+          "id": "865f5cd95ed74f5b82b421e70b472abb",
+          "submitted_at": "2026-12-24T04:01:13.164770+00:00",
+          "options": {
+            "a4": "无人之境",
+            "a3": "美丽谎言",
+            "a2": "低等动物",
+            "a1": "美丽有罪"
+          },
+          "label": "a4",
+          "answer": "无人之境",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1285,
+            961
+          ],
+          "after": [
+            1286,
+            962
           ]
         }
       ]
