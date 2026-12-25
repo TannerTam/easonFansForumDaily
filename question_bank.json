@@ -4488,6 +4488,29 @@
             2531,
             1414
           ]
+        },
+        {
+          "id": "6437dd2b0ee247e78664f505171719be",
+          "submitted_at": "2026-12-25T04:02:16.833223+00:00",
+          "options": {
+            "a1": "香港",
+            "a4": "广州",
+            "a2": "北京",
+            "a3": "上海"
+          },
+          "label": "a1",
+          "answer": "香港",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1289,
+            963
+          ],
+          "after": [
+            1290,
+            964
+          ]
         }
       ]
     },
@@ -6927,6 +6950,29 @@
             1125,
             832
           ]
+        },
+        {
+          "id": "ef39758e48b945abab4aa84d33587d0b",
+          "submitted_at": "2026-12-25T04:00:28.814771+00:00",
+          "options": {
+            "a2": "65",
+            "a3": "67",
+            "a1": "66",
+            "a4": "68"
+          },
+          "label": "a1",
+          "answer": "66",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2601,
+            1474
+          ],
+          "after": [
+            2602,
+            1475
+          ]
         }
       ]
     },
@@ -8451,6 +8497,29 @@
             2467,
             1367
           ]
+        },
+        {
+          "id": "6d225e898316401ca794bc26d991d16e",
+          "submitted_at": "2026-12-25T04:00:25.120421+00:00",
+          "options": {
+            "a4": "Special Thanks To...",
+            "a1": "Special Thanks To 1",
+            "a3": "Special Thanks To 3",
+            "a2": "Special Thanks To 2"
+          },
+          "label": "a4",
+          "answer": "Special Thanks To...",
+          "source": "answer_hint",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2600,
+            1473
+          ],
+          "after": [
+            2601,
+            1474
+          ]
         }
       ],
       "answer_hint": {
@@ -9173,6 +9242,29 @@
           "after": [
             2559,
             1435
+          ]
+        },
+        {
+          "id": "35c1e3b63b1f474491b8626abc8589c7",
+          "submitted_at": "2026-12-25T04:00:21.575696+00:00",
+          "options": {
+            "a1": "阴天快乐",
+            "a3": "愚人快乐",
+            "a4": "快乐男生",
+            "a2": "快乐女孩"
+          },
+          "label": "a2",
+          "answer": "快乐女孩",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2599,
+            1472
+          ],
+          "after": [
+            2600,
+            1473
           ]
         }
       ]
@@ -13346,6 +13438,62 @@
           "after": [
             1286,
             962
+          ]
+        }
+      ]
+    },
+    "041232ba76bc7ef624d3ad8183816f300c736b71145c0340c215a965c0c0914e": {
+      "question": "以下哪首不是陈奕迅的歌？",
+      "attempts": [
+        {
+          "id": "d86ccb9b31aa4d089260567361c8e5ae",
+          "submitted_at": "2026-12-25T04:01:57.390460+00:00",
+          "options": {
+            "a2": "Shall We Talk",
+            "a4": "TAIPEI CITY",
+            "a3": "Shall We Go",
+            "a1": "Shall We Dance"
+          },
+          "label": "a1",
+          "answer": "Shall We Dance",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            1287,
+            963
+          ],
+          "after": [
+            1288,
+            963
+          ]
+        }
+      ]
+    },
+    "844987af12df661a09876b556c3551df837ad7d3ee493c9a83f9f68467ba51f2": {
+      "question": "2023年新专《CHIN UP!》第一首录的歌是哪首？",
+      "attempts": [
+        {
+          "id": "b502cb2fb36b4e6a9744fe6aa20ddfbb",
+          "submitted_at": "2026-12-25T04:02:12.711810+00:00",
+          "options": {
+            "a1": "尘大师",
+            "a3": "人啊人",
+            "a4": "是但求其爱",
+            "a2": "焦焦焦"
+          },
+          "label": "a1",
+          "answer": "尘大师",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            1288,
+            963
+          ],
+          "after": [
+            1289,
+            963
           ]
         }
       ]
