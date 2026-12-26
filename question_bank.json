@@ -1616,6 +1616,29 @@
             2456,
             1360
           ]
+        },
+        {
+          "id": "594e5bf1d0d84015b60f2812d24df351",
+          "submitted_at": "2026-12-26T04:03:45.234089+00:00",
+          "options": {
+            "a1": "富士山下",
+            "a2": "明年今日",
+            "a4": "幸福摩天轮",
+            "a3": "七百年后"
+          },
+          "label": "a4",
+          "answer": "幸福摩天轮",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1290,
+            964
+          ],
+          "after": [
+            1291,
+            965
+          ]
         }
       ]
     },
@@ -4824,6 +4847,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "a227caacf6594b12a59dd0d8d4b979ee",
+          "submitted_at": "2026-12-26T04:03:48.168059+00:00",
+          "options": {
+            "a3": "英国兰卡斯特大学",
+            "a4": "英国金斯顿大学",
+            "a2": "英国牛津大学",
+            "a1": "英国剑桥大学"
+          },
+          "label": "a4",
+          "answer": "英国金斯顿大学",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1291,
+            965
+          ],
+          "after": [
+            1292,
+            966
+          ]
         }
       ]
     },
@@ -5406,6 +5452,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "c7510a9ec3474faf8919f2be91afa893",
+          "submitted_at": "2026-12-26T04:03:50.016567+00:00",
+          "options": {
+            "a1": "十年",
+            "a2": "爱情转移",
+            "a3": "富士山下",
+            "a4": "爱是一本书"
+          },
+          "label": "a2",
+          "answer": "爱情转移",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1292,
+            966
+          ],
+          "after": [
+            1293,
+            967
+          ]
         }
       ]
     },
@@ -7638,6 +7707,29 @@
           "after": [
             1141,
             845
+          ]
+        },
+        {
+          "id": "2d9b43eeff28418a9a5a5e80d1adfcb9",
+          "submitted_at": "2026-12-26T04:02:25.896158+00:00",
+          "options": {
+            "a2": "不是我",
+            "a4": "听陈奕迅的歌",
+            "a1": "俗",
+            "a3": "全情关注"
+          },
+          "label": "a2",
+          "answer": "不是我",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2602,
+            1475
+          ],
+          "after": [
+            2603,
+            1476
           ]
         }
       ]
@@ -13494,6 +13586,62 @@
           "after": [
             1289,
             963
+          ]
+        }
+      ]
+    },
+    "dd30de6ba7ca6900d2f632f806e3b62f81eff12e8c35dd08aba45aff8f7f3985": {
+      "question": "以下哪首不是陈奕迅的歌？",
+      "attempts": [
+        {
+          "id": "aec74f9e697e44638c906abfdb9038cc",
+          "submitted_at": "2026-12-26T04:02:34.694843+00:00",
+          "options": {
+            "a4": "美丽谎言",
+            "a3": "美满人生",
+            "a1": "美丽有罪",
+            "a2": "美丽心情"
+          },
+          "label": "a2",
+          "answer": "美丽心情",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2603,
+            1476
+          ],
+          "after": [
+            2604,
+            1477
+          ]
+        }
+      ]
+    },
+    "f51db25b6124d7ecc4dfb46c4554190f544eaf19a27e75d9cbbc4c85a24ce1a2": {
+      "question": "以下哪首不是陈奕迅的歌？",
+      "attempts": [
+        {
+          "id": "fa15cb8f77a64589adfad21f8e60d162",
+          "submitted_at": "2026-12-26T04:03:09.729747+00:00",
+          "options": {
+            "a3": "还有什么可以送给你",
+            "a1": "爱有什么罪",
+            "a2": "你为什么哭了呢",
+            "a4": "我什么都没有"
+          },
+          "label": "a1",
+          "answer": "爱有什么罪",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2604,
+            1477
+          ],
+          "after": [
+            2605,
+            1478
           ]
         }
       ]
