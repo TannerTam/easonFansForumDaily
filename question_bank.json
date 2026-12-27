@@ -484,6 +484,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "28fd76ff07074dd08a1f96b82ce823af",
+          "submitted_at": "2026-12-27T03:57:46.977121+00:00",
+          "options": {
+            "a3": "食杯面",
+            "a2": "煲剧",
+            "a1": "唱歌",
+            "a4": "吹水"
+          },
+          "label": "a2",
+          "answer": "煲剧",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1293,
+            967
+          ],
+          "after": [
+            1294,
+            968
+          ]
         }
       ]
     },
@@ -1097,6 +1120,29 @@
           "after": [
             2586,
             1460
+          ]
+        },
+        {
+          "id": "565653574ac04ad79e1086f2c683d288",
+          "submitted_at": "2026-12-27T03:57:16.740807+00:00",
+          "options": {
+            "a2": "人车志",
+            "a3": "烟味",
+            "a4": "习惯说",
+            "a1": "今天只做一件事"
+          },
+          "label": "a4",
+          "answer": "习惯说",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2606,
+            1478
+          ],
+          "after": [
+            2607,
+            1479
           ]
         }
       ]
@@ -6479,6 +6525,29 @@
           "after": [
             2433,
             1341
+          ]
+        },
+        {
+          "id": "937e0c79299340dfa476ef8062af48c5",
+          "submitted_at": "2026-12-27T03:57:18.658372+00:00",
+          "options": {
+            "a3": "时光隧道",
+            "a1": "时代曲",
+            "a4": "时光倒流二十年",
+            "a2": "时代巨轮"
+          },
+          "label": "a1",
+          "answer": "时代曲",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2607,
+            1479
+          ],
+          "after": [
+            2608,
+            1480
           ]
         }
       ]
@@ -13642,6 +13711,90 @@
           "after": [
             2605,
             1478
+          ]
+        }
+      ]
+    },
+    "72ab0b5b860129e491aae17b483b266b233734bbaec4085092dcecc782891d7e": {
+      "question": "以下哪首不是陈奕迅的歌？",
+      "attempts": [
+        {
+          "id": "f0370c87db354c648f441a1e8f712a02",
+          "submitted_at": "2026-12-27T03:57:14.898370+00:00",
+          "options": {
+            "a2": "27",
+            "a3": "24",
+            "a1": "1874",
+            "a4": "7"
+          },
+          "label": "a1",
+          "answer": "1874",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            2605,
+            1478
+          ],
+          "after": [
+            2606,
+            1478
+          ]
+        }
+      ]
+    },
+    "1f74a46deb55a5e8fe0d83ae72518866558aa7e9fcfde3da806fa33e72ed046c": {
+      "question": "陈奕迅翻唱过以下哪首歌？",
+      "attempts": [
+        {
+          "id": "54eec1a6599344db8f7ee5a72c9ad579",
+          "submitted_at": "2026-12-27T03:57:55.900985+00:00",
+          "options": {
+            "a2": "给爸爸的信",
+            "a1": "给儿子的信",
+            "a4": "给你写的信",
+            "a3": "给妈妈的信"
+          },
+          "label": "a1",
+          "answer": "给儿子的信",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1294,
+            968
+          ],
+          "after": [
+            1295,
+            969
+          ]
+        }
+      ]
+    },
+    "a0242ef7389d91d76a56b2ef1eb26f0d12f58e8a2380e978aae74f369fb4d61c": {
+      "question": "在DNA采访中，Eason一直想做却一直没做成的是？",
+      "attempts": [
+        {
+          "id": "88e377e07d6b465198dcff376077109e",
+          "submitted_at": "2026-12-27T03:58:14.134805+00:00",
+          "options": {
+            "a4": "最佳男歌手",
+            "a2": "最佳女歌手",
+            "a3": "全球巡演",
+            "a1": "一年一张专辑"
+          },
+          "label": "a1",
+          "answer": "一年一张专辑",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            1295,
+            969
+          ],
+          "after": [
+            1296,
+            969
           ]
         }
       ]
