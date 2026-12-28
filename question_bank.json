@@ -3932,6 +3932,29 @@
             1258,
             940
           ]
+        },
+        {
+          "id": "c903e23558934b8aba358b12fe55d37f",
+          "submitted_at": "2026-12-28T04:03:24.919470+00:00",
+          "options": {
+            "a1": "2005",
+            "a2": "2006",
+            "a3": "2007",
+            "a4": "2008"
+          },
+          "label": "a3",
+          "answer": "2007",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1297,
+            970
+          ],
+          "after": [
+            1298,
+            971
+          ]
         }
       ]
     },
@@ -6277,6 +6300,29 @@
             1114,
             827
           ]
+        },
+        {
+          "id": "da996806587148719fdc8ded856df144",
+          "submitted_at": "2026-12-28T04:02:44.448839+00:00",
+          "options": {
+            "a2": "《Better Man》",
+            "a4": "《改造人》",
+            "a1": "《起点‧终站》",
+            "a3": "《细路》"
+          },
+          "label": "a1",
+          "answer": "《起点‧终站》",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2610,
+            1482
+          ],
+          "after": [
+            2611,
+            1483
+          ]
         }
       ]
     },
@@ -7562,6 +7608,29 @@
           "after": [
             2448,
             1353
+          ]
+        },
+        {
+          "id": "ca7bebd764f54880bfce4eda2154e8b4",
+          "submitted_at": "2026-12-28T04:03:26.439546+00:00",
+          "options": {
+            "a3": "2003",
+            "a2": "2001",
+            "a4": "2002",
+            "a1": "2000"
+          },
+          "label": "a3",
+          "answer": "2003",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1298,
+            971
+          ],
+          "after": [
+            1299,
+            972
           ]
         }
       ]
@@ -12702,6 +12771,29 @@
             2561,
             1436
           ]
+        },
+        {
+          "id": "7e582f0adf3a42bc88889333123e0d75",
+          "submitted_at": "2026-12-28T04:02:41.119184+00:00",
+          "options": {
+            "a2": "反高潮",
+            "a3": "不知所谓",
+            "a1": "昨日",
+            "a4": "与我常在"
+          },
+          "label": "a3",
+          "answer": "不知所谓",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2608,
+            1480
+          ],
+          "after": [
+            2609,
+            1481
+          ]
         }
       ]
     },
@@ -12937,6 +13029,29 @@
           "after": [
             2574,
             1448
+          ]
+        },
+        {
+          "id": "4cd7b8d31d014463af95b1c8d47684f4",
+          "submitted_at": "2026-12-28T04:02:42.692352+00:00",
+          "options": {
+            "a2": "再决定今天只要相信爱",
+            "a3": "抬头吧相信爱你便能飞",
+            "a1": "可是我 我相信爱",
+            "a4": "相信爱一天抵过永远"
+          },
+          "label": "a4",
+          "answer": "相信爱一天抵过永远",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2609,
+            1481
+          ],
+          "after": [
+            2610,
+            1482
           ]
         }
       ]
@@ -13795,6 +13910,34 @@
           "after": [
             1296,
             969
+          ]
+        }
+      ]
+    },
+    "da2d472df1c1236be51d288c89869cda8dec74d303e1cdbd5619d8bede132465": {
+      "question": "以下哪位没有参与歌曲《相信你的人》的创作监制？",
+      "attempts": [
+        {
+          "id": "edfb1f6644424d7782ba2c35f6c20c65",
+          "submitted_at": "2026-12-28T04:03:23.368868+00:00",
+          "options": {
+            "a1": "陈小霞",
+            "a2": "姚若龙",
+            "a3": "陈辉阳",
+            "a4": "林夕"
+          },
+          "label": "a4",
+          "answer": "林夕",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1296,
+            969
+          ],
+          "after": [
+            1297,
+            970
           ]
         }
       ]
