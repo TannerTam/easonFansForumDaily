@@ -8179,6 +8179,29 @@
             2511,
             1398
           ]
+        },
+        {
+          "id": "c684cc1431cc41048c3cad21e05f39b2",
+          "submitted_at": "2026-12-29T04:03:43.717766+00:00",
+          "options": {
+            "a3": "每一首歌好好去玩",
+            "a1": "要诚恳的表达你想表达的东西",
+            "a4": "做好自己就可以了",
+            "a2": "把每首歌高音都唱好"
+          },
+          "label": "a1",
+          "answer": "要诚恳的表达你想表达的东西",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2612,
+            1484
+          ],
+          "after": [
+            2613,
+            1485
+          ]
         }
       ]
     },
@@ -10416,6 +10439,29 @@
             2501,
             1389
           ]
+        },
+        {
+          "id": "0c93aead0a47491083b0c6ce989463c4",
+          "submitted_at": "2026-12-29T04:03:45.533886+00:00",
+          "options": {
+            "a2": "不死传说",
+            "a3": "斗战神",
+            "a4": "新的世界",
+            "a1": "我的理想"
+          },
+          "label": "a3",
+          "answer": "斗战神",
+          "source": "answer_hint",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2613,
+            1485
+          ],
+          "after": [
+            2614,
+            1486
+          ]
         }
       ],
       "answer_hint": {
@@ -12022,6 +12068,29 @@
           "after": [
             1227,
             912
+          ]
+        },
+        {
+          "id": "922e88487b53470387ac019f205b2a4e",
+          "submitted_at": "2026-12-29T04:04:29.905920+00:00",
+          "options": {
+            "a1": "新歌",
+            "a4": "新月",
+            "a3": "新章",
+            "a2": "新篇"
+          },
+          "label": "a1",
+          "answer": "新歌",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1299,
+            972
+          ],
+          "after": [
+            1300,
+            973
           ]
         }
       ]
@@ -13938,6 +14007,90 @@
           "after": [
             1297,
             970
+          ]
+        }
+      ]
+    },
+    "980c7ad0ecf7f0c9b016199d886e74917c94f9d746260e90c2575913856d8d2e": {
+      "question": "陈奕迅以下哪张专辑收录了其出道至今字数最长和笔画最少歌名作品？",
+      "attempts": [
+        {
+          "id": "e5fe7a7955ba48c9866dc7c40ff93933",
+          "submitted_at": "2026-12-29T04:03:41.947031+00:00",
+          "options": {
+            "a1": "幸福",
+            "a3": "打得火热",
+            "a2": "天佑爱人",
+            "a4": "shall we dance？shall we talk！"
+          },
+          "label": "a2",
+          "answer": "天佑爱人",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2611,
+            1483
+          ],
+          "after": [
+            2612,
+            1484
+          ]
+        }
+      ]
+    },
+    "2b8d723248c5c0e9ff17f9cdb2b9a81c9584ed72c1be13a9430ae161146c7fc2": {
+      "question": "以下哪首不是陈奕迅的歌？",
+      "attempts": [
+        {
+          "id": "ae1faa6a0637499bba9d4496519b03c7",
+          "submitted_at": "2026-12-29T04:04:57.522991+00:00",
+          "options": {
+            "a1": "大得太快",
+            "a3": "快高长大",
+            "a2": "大个女",
+            "a4": "大海"
+          },
+          "label": "a3",
+          "answer": "快高长大",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            1300,
+            973
+          ],
+          "after": [
+            1301,
+            973
+          ]
+        }
+      ]
+    },
+    "a44e83fbeae8a618a58da70111b2e2256df4d74400a25479e25ae3606af8bec2": {
+      "question": "以下哪首歌是陈奕迅作曲的？",
+      "attempts": [
+        {
+          "id": "af4485caf0c342f184237ba0a6162987",
+          "submitted_at": "2026-12-29T04:05:07.069838+00:00",
+          "options": {
+            "a2": "怕死",
+            "a4": "披风",
+            "a3": "预感",
+            "a1": "解药"
+          },
+          "label": "a1",
+          "answer": "解药",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1301,
+            973
+          ],
+          "after": [
+            1302,
+            974
           ]
         }
       ]
