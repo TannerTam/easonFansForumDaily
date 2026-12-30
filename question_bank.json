@@ -1971,6 +1971,29 @@
             2580,
             1454
           ]
+        },
+        {
+          "id": "2c32daaf12c14107a0ea6f1a194ffe6b",
+          "submitted_at": "2026-12-30T03:57:43.237035+00:00",
+          "options": {
+            "a2": "黑面",
+            "a1": "黑色幽默",
+            "a3": "黑洞",
+            "a4": "床上的黑洞"
+          },
+          "label": "a1",
+          "answer": "黑色幽默",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1302,
+            974
+          ],
+          "after": [
+            1303,
+            975
+          ]
         }
       ]
     },
@@ -7208,6 +7231,29 @@
             2478,
             1374
           ]
+        },
+        {
+          "id": "e780f375d5be49ddb440eeac272177f9",
+          "submitted_at": "2026-12-30T03:56:55.865401+00:00",
+          "options": {
+            "a2": "一滴眼泪",
+            "a1": "酝酿",
+            "a4": "反正是我",
+            "a3": "婚礼的祝福"
+          },
+          "label": "a2",
+          "answer": "一滴眼泪",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2616,
+            1488
+          ],
+          "after": [
+            2617,
+            1489
+          ]
         }
       ]
     },
@@ -8807,6 +8853,29 @@
             1153,
             853
           ]
+        },
+        {
+          "id": "f0d575b15c43493984c2dafc91cd7fd7",
+          "submitted_at": "2026-12-30T03:56:51.585097+00:00",
+          "options": {
+            "a3": "It's About Life",
+            "a4": "About Life",
+            "a1": "About Time",
+            "a2": "It's About Time"
+          },
+          "label": "a2",
+          "answer": "It's About Time",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2614,
+            1486
+          ],
+          "after": [
+            2615,
+            1487
+          ]
         }
       ]
     },
@@ -8941,6 +9010,29 @@
           "after": [
             1155,
             854
+          ]
+        },
+        {
+          "id": "166469c56b9a4523834103f9dea8e5cb",
+          "submitted_at": "2026-12-30T03:56:53.819647+00:00",
+          "options": {
+            "a3": "我会好好加油传递一些美好的信息",
+            "a2": "我应该要把好的一些概念，要分享出去",
+            "a1": "我应该做一些正能量的东西分享出去",
+            "a4": "我应该去做一些自己力所能及的事情"
+          },
+          "label": "a2",
+          "answer": "我应该要把好的一些概念，要分享出去",
+          "source": "answer_hint",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2615,
+            1487
+          ],
+          "after": [
+            2616,
+            1488
           ]
         }
       ],
@@ -12171,6 +12263,29 @@
             2545,
             1424
           ]
+        },
+        {
+          "id": "76b2ff06252c45d0ab0bef4034cea546",
+          "submitted_at": "2026-12-30T03:57:44.961226+00:00",
+          "options": {
+            "a2": "刘德华《忘情水》 / 黎明《今夜你会不会来》/ 郭富城《对你爱不完》",
+            "a4": "谢霆锋《因为爱所以爱》/Beyond《光辉岁月》/ 谭咏麟《再等几天》",
+            "a3": "梁咏琪《短发》 / 郑秀文《值得》 / 林忆莲《伤痕》",
+            "a1": "草蜢《宝贝对不起》 /杜德伟《不走》/陈小春《神啊救救我》"
+          },
+          "label": "a4",
+          "answer": "谢霆锋《因为爱所以爱》/Beyond《光辉岁月》/ 谭咏麟《再等几天》",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1303,
+            975
+          ],
+          "after": [
+            1304,
+            976
+          ]
         }
       ]
     },
@@ -13447,6 +13562,29 @@
           "after": [
             1271,
             948
+          ]
+        },
+        {
+          "id": "4f551ca17df8436d9dd60987893e6d15",
+          "submitted_at": "2026-12-30T03:57:46.678415+00:00",
+          "options": {
+            "a2": "梁家辉",
+            "a1": "谢霆锋",
+            "a4": "张家辉",
+            "a3": "古天乐"
+          },
+          "label": "a3",
+          "answer": "古天乐",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1304,
+            976
+          ],
+          "after": [
+            1305,
+            977
           ]
         }
       ]
