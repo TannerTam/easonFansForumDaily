@@ -1595,6 +1595,29 @@
             1280,
             956
           ]
+        },
+        {
+          "id": "271e0a44012b45458cbd72e725f5b5e0",
+          "submitted_at": "2026-12-31T04:02:11.611502+00:00",
+          "options": {
+            "a4": "那一夜有没有说",
+            "a3": "不如承诺来的简单",
+            "a2": "今天只做一件事",
+            "a1": "那些让你死去活来的女孩"
+          },
+          "label": "a4",
+          "answer": "那一夜有没有说",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2617,
+            1489
+          ],
+          "after": [
+            2618,
+            1490
+          ]
         }
       ]
     },
@@ -4441,6 +4464,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "01e6ca9040c746c8b796f0ab2af91237",
+          "submitted_at": "2026-12-31T04:03:11.600885+00:00",
+          "options": {
+            "a3": "伤心证明书",
+            "a4": "心深伤透",
+            "a1": "伤信",
+            "a2": "伤心苦酒"
+          },
+          "label": "a2",
+          "answer": "伤心苦酒",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1306,
+            978
+          ],
+          "after": [
+            1307,
+            979
+          ]
         }
       ]
     },
@@ -10937,6 +10983,27 @@
             1193,
             882
           ]
+        },
+        {
+          "id": "60556547c4df44c9b2e932c40c50467a",
+          "submitted_at": "2026-12-31T04:03:13.123685+00:00",
+          "options": {
+            "a2": "十年",
+            "a1": "明年今日"
+          },
+          "label": "a1",
+          "answer": "明年今日",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1307,
+            979
+          ],
+          "after": [
+            1308,
+            980
+          ]
         }
       ]
     },
@@ -14229,6 +14296,90 @@
           "after": [
             1302,
             974
+          ]
+        }
+      ]
+    },
+    "0c4da3bc922577aeb329066555fbc89156544b1c2aaec766ecfb5ded05a531ce": {
+      "question": "在DNA采访中，陈奕迅想跟哪位欧美歌手合作？",
+      "attempts": [
+        {
+          "id": "a9fa4fa35101427fa22cd01f33c7ef0c",
+          "submitted_at": "2026-12-31T04:02:24.514841+00:00",
+          "options": {
+            "a3": "迈克尔·杰克逊(MichaelJackson)",
+            "a2": "麦当娜(Madonna)",
+            "a4": "兰尼·克拉维茨（Lenny Kravitz）",
+            "a1": "泰勒·斯威夫特(TaylorSwift)"
+          },
+          "label": "a3",
+          "answer": "迈克尔·杰克逊(MichaelJackson)",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            2618,
+            1490
+          ],
+          "after": [
+            2619,
+            1490
+          ]
+        }
+      ]
+    },
+    "3eb16d6dbdc7bee91ee6fb5307ad55f69014bc21db9d16a0bb399779391b4c7d": {
+      "question": "以下哪首歌是陈奕迅作曲的？",
+      "attempts": [
+        {
+          "id": "ec637680a1ca4560b493a84758d6571b",
+          "submitted_at": "2026-12-31T04:02:36.330605+00:00",
+          "options": {
+            "a3": "PG家长指引",
+            "a2": "专家话",
+            "a1": "冤家",
+            "a4": "爱上一个不回家的人"
+          },
+          "label": "a3",
+          "answer": "PG家长指引",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2619,
+            1490
+          ],
+          "after": [
+            2620,
+            1491
+          ]
+        }
+      ]
+    },
+    "50601b21dbe05c5756f754d7c17d958bb771333d453a8444d86ca7a5e7da33b7": {
+      "question": "以下哪首歌是陈奕迅作曲的？",
+      "attempts": [
+        {
+          "id": "40eb93ff28a04b78871b69a84d1ba066",
+          "submitted_at": "2026-12-31T04:03:10.000459+00:00",
+          "options": {
+            "a2": "郑秀文 - 肖邦写过的歌",
+            "a1": "杨千嬅 - 最后的歌",
+            "a3": "周杰伦 - 给我一首歌的时间",
+            "a4": "叶倩文 - 最难唱的情歌"
+          },
+          "label": "a2",
+          "answer": "郑秀文 - 肖邦写过的歌",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1305,
+            977
+          ],
+          "after": [
+            1306,
+            978
           ]
         }
       ]
