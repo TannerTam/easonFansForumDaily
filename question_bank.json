@@ -7724,6 +7724,29 @@
             1299,
             972
           ]
+        },
+        {
+          "id": "80a261e77d534341a86068476ab6d19e",
+          "submitted_at": "2027-01-01T04:04:47.529790+00:00",
+          "options": {
+            "a4": "2002",
+            "a2": "2001",
+            "a1": "2000",
+            "a3": "2003"
+          },
+          "label": "a3",
+          "answer": "2003",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1309,
+            981
+          ],
+          "after": [
+            1310,
+            982
+          ]
         }
       ]
     },
@@ -14380,6 +14403,146 @@
           "after": [
             1306,
             978
+          ]
+        }
+      ]
+    },
+    "b7f4923adad6e7b88ab576f2aa02da35ee00f44256a484304a4904c5f63517e1": {
+      "question": "在Fear and Dreams 演唱会香港站，哪一日是Eason在红馆的第100场个人演唱会？",
+      "attempts": [
+        {
+          "id": "ba4367c1d2a64b8798540738f86b0e9a",
+          "submitted_at": "2027-01-01T04:03:30.062660+00:00",
+          "options": {
+            "a4": "12月26日",
+            "a2": "12月23日",
+            "a1": "12月24日",
+            "a3": "12月25日"
+          },
+          "label": "a1",
+          "answer": "12月24日",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2620,
+            1491
+          ],
+          "after": [
+            2621,
+            1492
+          ]
+        }
+      ]
+    },
+    "8162fcc423c4f176db782ca22fbf4535b67ed4147ded11aa7fbd8b898801aec9": {
+      "question": "以下哪首歌是陈奕迅作曲的？",
+      "attempts": [
+        {
+          "id": "c220a15f92104fb582b54f44f26d7ec1",
+          "submitted_at": "2027-01-01T04:03:35.561350+00:00",
+          "options": {
+            "a1": "床头灯",
+            "a3": "两名男子街头相遇",
+            "a4": "床头床尾",
+            "a2": "床上的黑洞"
+          },
+          "label": "a4",
+          "answer": "床头床尾",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2621,
+            1492
+          ],
+          "after": [
+            2622,
+            1493
+          ]
+        }
+      ]
+    },
+    "8c2550eb5c08f63ea4885cc803489b8d6114ff377620de66dda937225a103f2f": {
+      "question": "以下哪首不是陈奕迅的歌？",
+      "attempts": [
+        {
+          "id": "dcf137b1be7f464a95dbf639b92f2b24",
+          "submitted_at": "2027-01-01T04:04:04.142240+00:00",
+          "options": {
+            "a4": "斯德哥尔摩情人",
+            "a2": "2001太空漫游",
+            "a3": "原来你也在这里",
+            "a1": "时光倒流二十年"
+          },
+          "label": "a2",
+          "answer": "2001太空漫游",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            2622,
+            1493
+          ],
+          "after": [
+            2623,
+            1493
+          ]
+        }
+      ]
+    },
+    "3bd8acac9675baa29d9c3ef9e13c37ee9a0a1b95ac864ce58b58a5da6b76391c": {
+      "question": "在陈奕迅的《好久不见》MV中，陈奕迅以黑白色调模仿了哪位喜剧大师？",
+      "attempts": [
+        {
+          "id": "eb8e7dd5cca34e948648c11e028f0ec1",
+          "submitted_at": "2027-01-01T04:04:45.514106+00:00",
+          "options": {
+            "a4": "金·凯瑞",
+            "a3": "憨豆先生",
+            "a1": "查理·卓别林",
+            "a2": "巴斯特·基顿"
+          },
+          "label": "a1",
+          "answer": "查理·卓别林",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1308,
+            980
+          ],
+          "after": [
+            1309,
+            981
+          ]
+        }
+      ]
+    },
+    "78d4b3b69ddd575a134e04dcaeac099a9ffa2130eaf707614eef3ee0b2656714": {
+      "question": "以下哪张专辑没得到过四台联颁音乐大奖-大碟奖？",
+      "attempts": [
+        {
+          "id": "7b5d8de5deae4c1e93729d213319d1f6",
+          "submitted_at": "2027-01-01T04:05:26.901711+00:00",
+          "options": {
+            "a4": "《The Line Up》",
+            "a2": "《U87》",
+            "a3": "《H³M》",
+            "a1": "《Shall We Dance? Shall We Talk!》"
+          },
+          "label": "a3",
+          "answer": "《H³M》",
+          "source": "api",
+          "correct": false,
+          "result": "confirmed",
+          "before": [
+            1310,
+            982
+          ],
+          "after": [
+            1311,
+            982
           ]
         }
       ]
