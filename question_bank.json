@@ -1076,6 +1076,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "db423c741bc8418ba503ada1386c98f3",
+          "submitted_at": "2027-01-02T04:01:37.777828+00:00",
+          "options": {
+            "a4": "今日",
+            "a3": "今日我离别",
+            "a2": "今天等我来",
+            "a1": "今天只做一件事"
+          },
+          "label": "a3",
+          "answer": "今日我离别",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1312,
+            983
+          ],
+          "after": [
+            1313,
+            984
+          ]
         }
       ]
     },
@@ -2867,6 +2890,29 @@
           "result": "confirmed",
           "before": null,
           "after": null
+        },
+        {
+          "id": "d7d9da32c5a94c3e898ec640973c2329",
+          "submitted_at": "2027-01-02T04:00:40.597175+00:00",
+          "options": {
+            "a4": "敌人",
+            "a1": "兄弟",
+            "a2": "兄妹",
+            "a3": "情人"
+          },
+          "label": "a3",
+          "answer": "情人",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2625,
+            1495
+          ],
+          "after": [
+            2626,
+            1496
+          ]
         }
       ]
     },
@@ -13676,6 +13722,29 @@
             1305,
             977
           ]
+        },
+        {
+          "id": "023508e5686e4e178d78591e1e0e5ad0",
+          "submitted_at": "2027-01-02T04:01:39.274452+00:00",
+          "options": {
+            "a1": "谢霆锋",
+            "a2": "梁家辉",
+            "a3": "古天乐",
+            "a4": "张家辉"
+          },
+          "label": "a3",
+          "answer": "古天乐",
+          "source": "question_bank",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1313,
+            984
+          ],
+          "after": [
+            1314,
+            985
+          ]
         }
       ]
     },
@@ -14543,6 +14612,90 @@
           "after": [
             1311,
             982
+          ]
+        }
+      ]
+    },
+    "4658103489af63fff53cf51b35e504905e0f92f22e625649e56d02b49f2fb6f8": {
+      "question": "陈奕迅没有跟以下哪位女歌手合作出演过电影？",
+      "attempts": [
+        {
+          "id": "9cea987923564ef6b37b342f7922799b",
+          "submitted_at": "2027-01-02T04:00:28.233847+00:00",
+          "options": {
+            "a4": "郑秀文",
+            "a3": "杨千嬅",
+            "a2": "容祖儿",
+            "a1": "王菲"
+          },
+          "label": "a1",
+          "answer": "王菲",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2623,
+            1493
+          ],
+          "after": [
+            2624,
+            1494
+          ]
+        }
+      ]
+    },
+    "b9e8b21a0c81410ff928f46e19c1fb167bf4f30a3f6079cd02e1b83beb09889d": {
+      "question": "陈奕迅的《好久不见》粤语版是哪首歌？",
+      "attempts": [
+        {
+          "id": "6650aaab0b90424da6027580fb8389e7",
+          "submitted_at": "2027-01-02T04:00:38.719181+00:00",
+          "options": {
+            "a2": "不如不见",
+            "a3": "不如相见",
+            "a1": "不如一见",
+            "a4": "不见不散"
+          },
+          "label": "a2",
+          "answer": "不如不见",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            2624,
+            1494
+          ],
+          "after": [
+            2625,
+            1495
+          ]
+        }
+      ]
+    },
+    "1a8d25caa656d2d5731b1c46911a9076b4a7a2193415cd33a86972b7f55a29f5": {
+      "question": "在《陈鲁豫·慢谈》中，陈奕迅在寿臣剧院演出的主题用哪首歌来命名？",
+      "attempts": [
+        {
+          "id": "dee711f044da410fb9232a7340469ef2",
+          "submitted_at": "2027-01-02T04:01:36.245331+00:00",
+          "options": {
+            "a4": "黄金时代",
+            "a3": "天下无双",
+            "a1": "我的快乐时代",
+            "a2": "我什么都没有"
+          },
+          "label": "a1",
+          "answer": "我的快乐时代",
+          "source": "api",
+          "correct": true,
+          "result": "confirmed",
+          "before": [
+            1311,
+            982
+          ],
+          "after": [
+            1312,
+            983
           ]
         }
       ]
